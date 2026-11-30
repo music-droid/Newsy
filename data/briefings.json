@@ -1,5 +1,954 @@
 [
   {
+    "id": "2026-11-30-morning",
+    "date": "2026-11-30",
+    "slot": "morning",
+    "label": "Monday",
+    "generatedAt": "2026-11-30T06:44:30-05:00",
+    "schema": 2,
+    "topLine": "Pope Leo opens Advent and meets Merz; Ethiopia advances near Badme; Ebola passes 6,000 dead; mines in Hormuz; Spain swings right; Tesla’s best week since 2025; Giannis scores 36 off the bench.",
+    "podcastPreview": "Here's what's ahead: Pope Leo opening Advent and meeting Germany's chancellor, Ethiopian troops pushing toward Eritrea's lines near Badme, Ebola deaths passing six thousand, tankers striking mines in the Strait of Hormuz, Spain swinging to the right, Tesla's best week in eighteen months, Archbishop Wenski's first visit to the Cayman Islands, and Giannis scoring thirty-six off the bench.",
+    "beats": [
+      {
+        "id": "world",
+        "title": "World",
+        "headline": "Advent begins; Badme fighting; Ebola tops 6,000; Hormuz mines; Spain right.",
+        "stories": [
+          {
+            "headline": "Vatican City: Pope Leo opens Advent with a call to “keep watch”",
+            "body": "<p>On Sunday, the First Sunday of Advent, Pope Leo XIV told about 20,000 people in Saint Peter’s Square that keeping watch is not the restless, sleepless distraction so many people know, but “a time of stillness” in which we hear the voice of God. He named the ways to do it: prayer, the Eucharist, Confession, listening to Scripture and works of charity. He asked that the road to Christmas bring “concrete steps toward peace” wherever there is war and aid for suffering peoples, and he honored the 11 martyrs beatified in Madrid on Saturday.</p>",
+            "sources": [
+              {
+                "name": "Vatican.va",
+                "url": "https://www.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261129-angelus.html"
+              },
+              {
+                "name": "Vatican News",
+                "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html"
+              }
+            ]
+          },
+          {
+            "headline": "Vatican City: Germany’s Merz meets the Pope; superiors told to serve",
+            "body": "<p>This morning in Rome, Chancellor Friedrich Merz had a private audience with the Pope, the first for a Catholic German chancellor since Helmut Kohl in 1998. Merz said they spoke at length about diplomacy to end the war in Ukraine, about responsible use of AI and about the state of democracy, and he renewed Germany’s invitation for a papal visit. On Thursday the Pope held an open dialogue with more than 250 superiors general of religious orders, telling them, “If we want to create unity, let us serve with charity,” and that consecrated life must defend the dignity of the person before “every other creature or artificial device.”</p>",
+            "sources": [
+              {
+                "name": "DW",
+                "url": "https://www.dw.com/en/germany-news-merz-to-meet-pope-leo-xiv-meloni-in-rome/live-80094577"
+              },
+              {
+                "name": "Vatican News",
+                "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-audience-usg-uisg-religious-superiors-audience-peace.html"
+              },
+              {
+                "name": "Holy See Press Office",
+                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130b.html"
+              }
+            ]
+          },
+          {
+            "headline": "Vatican City: “The arms race is a treacherous trap,” the Pope warns",
+            "body": "<p>At Wednesday’s general audience, continuing his catechesis on the Second Vatican Council, the Pope turned to Gaudium et Spes on peace, quoting his own encyclical Magnifica Humanitas on cyberattacks, information manipulation and “the automation of strategic decisions,” and repeating the Council’s warning that the arms race is “an utterly treacherous trap for humanity.” On Saturday he told a conference on Saint Augustine that injustice and lost hope are “clear signs of a spiritual crisis.” The Vatican also published his Christmas schedule: Midnight Mass at 10 p.m. Rome time, 4 p.m. Eastern, the Urbi et Orbi blessing at noon on Christmas Day, and a Jan. 1 Mass for the 60th World Day of Peace.</p>",
+            "sources": [
+              {
+                "name": "Holy See Press Office",
+                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/25/261125b.html"
+              },
+              {
+                "name": "Vatican News",
+                "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-spirituality-saint-augustine-conference.html"
+              },
+              {
+                "name": "Holy See Press Office",
+                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/24/261124b.html"
+              }
+            ]
+          },
+          {
+            "headline": "Africa: Ethiopia takes Gual Gemhalo after a night of fighting near Badme",
+            "body": "<p>The Badme front moved from standoff to ground combat this week. ACLED reports that Ethiopian forces retook Biyara and Adi Asmerom near the border over the Nov. 21 to 22 weekend, captured Waela Nihbi and Gemhalo on Nov. 25 after heavy shelling, and on Nov. 26 took full control of Gual Gemhalo after an all-night infantry battle with Eritrean troops and allied Tigrayan forces, then kept advancing toward Geza Tegaru and Sembel. No casualty figures have been released. The Church’s Fides agency reports that about one million people in Tigray remain displaced and nearly four million need aid, with hospitals short of medicine and drought adding to the hunger.</p>",
+            "sources": [
+              {
+                "name": "ACLED",
+                "url": "https://acleddata.com/ethiopia-alerts-archive"
+              },
+              {
+                "name": "African Conflict Line",
+                "url": "https://africancl.com/ethiopian-army-captures-gual-gemhalo-after-overnight-fighting-with-eritrean-forces-near-badme/"
+              },
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78478-AFRICA_ETHIOPIA_Tigray_One_million_displaced_and_nearly_four_million_in_need_of_aid_as_tensions_with_Eritrea_grow"
+              }
+            ],
+            "why": "Watch Sembel, which ACLED places on the Eritrean side of the line: an Ethiopian push there would turn border clashes into open war between the two states."
+          },
+          {
+            "headline": "Africa: Ebola deaths pass 6,000 as vaccine trials begin in Congo",
+            "body": "<p>Congo’s health ministry now counts 12,254 cases and 6,025 deaths since May, with 3,387 recoveries, in the country’s worst Ebola outbreak ever, centered on Ituri and rising fast in North Kivu. WHO kept the outbreak a global emergency and called for faster vaccine and treatment trials; trials of two experimental vaccines are due to begin today in eastern Congo, and Uganda began testing Moderna’s mRNA vaccine on Friday. WHO has verified at least 94 attacks on health care, and raids by the Islamic State-linked ADF killed at least 44 civilians in Ituri and 66 in North Kivu, including three health workers. Farther south, the FRN rebel coalition, the rebranded M23, says it shot down a government plane near Minembwe.</p>",
+            "sources": [
+              {
+                "name": "Euronews",
+                "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+              },
+              {
+                "name": "World Health Organization",
+                "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+              },
+              {
+                "name": "BBC",
+                "url": "https://www.bbc.com/news/articles/cwy7r5z8gg65o"
+              }
+            ]
+          },
+          {
+            "headline": "Africa: Sudan’s army closes on al-Nuhud; the RSF answers with drones",
+            "body": "<p>Sudan’s army and its allies have retaken more than 30 towns and villages across North and West Kordofan since early November, according to ACLED, and after taking al-Khuwei are about 60 kilometers from al-Nuhud, the RSF’s last major stronghold in West Kordofan. The RSF is answering from the air: the UN attributed 29 drone strikes on power and fuel sites in 11 states to the group over two weeks, and a Sudanese rights group says RSF raids killed at least 14 people in East Darfur and West Kordofan this week. In El Fasher, a year after its fall, Amnesty describes a city of fewer than 70,000 people living under surveillance, with aid still tightly limited.</p>",
+            "sources": [
+              {
+                "name": "The Nexus Brief",
+                "url": "https://thenexusbrief.com/sudan-kordofan-tips-the-balance-of-war-darfur-next"
+              },
+              {
+                "name": "Anadolu Agency",
+                "url": "https://www.aa.com.tr/en/middle-east/at-least-14-killed-in-rsf-attacks-on-east-darfur-west-kordofan-sudan-rights-group/4140138"
+              },
+              {
+                "name": "Amnesty International",
+                "url": "https://www.amnesty.org/en/latest/news/2026/10/sudan-el-fasher-civilians-suffer-unlawful-killings-detention-and-torture-one-year-after-citys-capture-by-the-rsf-new-testimony/"
+              }
+            ]
+          },
+          {
+            "headline": "Asia: Tankers strike mines in Hormuz as the Iran war grinds on",
+            "body": "<p>Iran’s Revolutionary Guard says three tankers have hit naval mines in the Strait of Hormuz in recent days, including a supertanker carrying more than 2 million barrels of crude, and that the latest was abandoned on fire near Ghanam Island early today. U.S. Central Command says it destroyed an Iranian sea drone that was trying to lay mines and that the main shipping lanes remain clear. Traffic has recovered from the war’s early freeze but is still below normal, about 109 crossings in 72 hours against roughly 138 a day in 2025, and the Houthis keep firing missiles at Saudi Arabia.</p>",
+            "sources": [
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+              },
+              {
+                "name": "Anadolu Agency",
+                "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996"
+              },
+              {
+                "name": "Iran International",
+                "url": "https://www.iranintl.com/en/202611294964"
+              }
+            ]
+          },
+          {
+            "headline": "Asia: Eisenkot walks away from Netanyahu as a new government nears",
+            "body": "<p>Sunday’s two-hour meeting between Gadi Eisenkot, who holds the mandate to form Israel’s next government, and Prime Minister Benjamin Netanyahu ended with no unity deal and no further talks planned. Eisenkot is now trying to build a coalition without Netanyahu, but Naftali Bennett says he will not sign until he sees the draft agreement on military service for ultra-Orthodox men. Eisenkot’s deadline is Friday, with a possible extension to Dec. 20, and analysts quoted by AP worry that Netanyahu may push to restart the war with Iran to hold on to power.</p>",
+            "sources": [
+              {
+                "name": "NPR / AP",
+                "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+              },
+              {
+                "name": "Anadolu Agency",
+                "url": "https://aa.com.tr/en/middle-east/israel-s-bennett-conditions-final-coalition-deal-on-agreement-over-ultra-orthodox-conscription/4142422"
+              }
+            ]
+          },
+          {
+            "headline": "Asia: Taiwan’s KMT keeps Taipei as Washington proposes new tariffs",
+            "body": "<p>In Saturday’s local elections, Taipei Mayor Chiang Wan-an of the China-friendly Kuomintang beat Beijing critic Puma Shen by roughly 54 to 46 percent, but the ruling DPP doubled its haul to 10 of 22 city and county seats while the KMT slipped from 14 to 11. Days earlier the U.S. Trade Representative proposed tariffs on 14 economies over factory overcapacity, from 10 percent on Singapore to 20 percent on China, with Japan, South Korea and Taiwan capped at 15 percent under their trade deals. Beijing threatened to retaliate, Tokyo rejected the premise and Seoul asked for talks.</p>",
+            "sources": [
+              {
+                "name": "CNA",
+                "url": "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471"
+              },
+              {
+                "name": "CNA",
+                "url": "https://www.channelnewsasia.com/asia/asian-governments-push-back-seek-deals-after-trumps-new-tariff-salvo-6583496"
+              },
+              {
+                "name": "USTR",
+                "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+              }
+            ]
+          },
+          {
+            "headline": "Europe: Ukraine offers a Black Sea truce as both sides hit energy",
+            "body": "<p>Kyiv passed a Black Sea ceasefire proposal to Moscow through India, Turkey and Egypt on Friday, a day after it said Russia hit two grain ships off Odesa; Russia wants oil exports included, which Ukraine will discuss only as part of a wider energy truce. The strikes went on: Russian attacks killed at least 10 people over Friday and Saturday, seven of them at an industrial site in Nizhyn, the Zaporizhzhia nuclear plant lost its last outside power line, Ukraine stopped exporting electricity and imposed hourly blackouts, and Ukrainian drones hit refineries deep inside Russia. The Kremlin has set no date for the next Abu Dhabi round, and the agreed exchange of about 1,000 prisoners had not happened as of Sunday.</p>",
+            "sources": [
+              {
+                "name": "Forum Geopolitica",
+                "url": "https://forumgeopolitica.com/article/russia-ukraine-the-week-in-brief-2229-november-2026"
+              },
+              {
+                "name": "RFE/RL",
+                "url": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html"
+              },
+              {
+                "name": "Kyiv Independent",
+                "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
+              }
+            ],
+            "why": "Kushner says the talks are at “a little bit of a deadlock” over territory; a Black Sea deal would be the first real truce of any kind since 2023."
+          },
+          {
+            "headline": "Europe: Spain swings right as Feijóo’s PP and Vox win a majority",
+            "body": "<p>Sunday’s snap election ended Pedro Sánchez’s eight years in power. Alberto Núñez Feijóo’s People’s Party won 132 seats and Vox 52, and with a Navarre ally the right holds 186 of 350, ten more than a majority, on turnout of 79.5 percent, up nearly 13 points. The Socialists fell to 116. Feijóo plans to govern with Vox, which would put a far-right party in a Spanish government for the first time since Franco, and Chancellor Merz was quick to congratulate him.</p>",
+            "sources": [
+              {
+                "name": "Catalan News",
+                "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
+              },
+              {
+                "name": "DW",
+                "url": "https://www.dw.com/en/germany-news-merz-to-meet-pope-leo-xiv-meloni-in-rome/live-80094577"
+              }
+            ]
+          },
+          {
+            "headline": "Europe: EU budget summit collapses; Ukraine loan pushed to December",
+            "body": "<p>A special EU summit on the 2028 to 2034 budget broke up early on Thursday night after Germany and the fiscally cautious “frugal” states walked out on Council President António Costa; leaders will try again a week before Christmas. Twenty-four states backed an extra loan to Ukraine of up to 45 billion euros for 2027, but Slovakia, the Czech Republic and Hungary object and Merz insists on all 27. The Commission also proposed a 22nd sanctions package aimed at Russian banks, crypto platforms and the shadow fleet, and in London, Prime Minister Andy Burnham’s government published the legal texts of its EU reset deal.</p>",
+            "sources": [
+              {
+                "name": "Euronews",
+                "url": "https://www.euronews.com/2026/11/27/europe-tonight-eu-budget-summit-collapses-as-spain-braces-for-vote-and-uk-unveils-deal"
+              },
+              {
+                "name": "BBC",
+                "url": "https://www.bbc.com/news/articles/cw4gnm3m9deno"
+              },
+              {
+                "name": "Forum Geopolitica",
+                "url": "https://forumgeopolitica.com/article/russia-ukraine-the-week-in-brief-2229-november-2026"
+              }
+            ]
+          },
+          {
+            "headline": "North America: Storms snarl Thanksgiving, but shoppers aim for a record",
+            "body": "<p>A powerful Thanksgiving storm left hundreds of thousands without power across the East and Midwest, shut several New Jersey bridges and flooded streets in coastal Virginia, while king tides battered the West Coast and hundreds of flights were canceled. A new cold front threatened damaging winds and tornadoes from the Great Lakes to the Gulf for the Sunday trip home, with rain reaching the East Coast for this morning’s commute. The National Retail Federation still expects holiday sales to grow 4.2 percent, another record, with more shoppers back in stores.</p>",
+            "sources": [
+              {
+                "name": "NPR",
+                "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
+              },
+              {
+                "name": "NBC News",
+                "url": "https://www.nbcnews.com/news/us-news/thanksgiving-travelers-face-weather-delays-150000-remain-power-rcna611675"
+              }
+            ]
+          },
+          {
+            "headline": "North America: Nvidia brings back Jensen Huang after Trump weighs in",
+            "body": "<p>Eleven days after he resigned amid reports that he had been the target of a foreign intelligence effort, Nvidia’s board unanimously reinstated Jensen Huang as CEO last Monday, saying senior U.S. officials had assured it his return poses no national security risk. President Trump had publicly urged the rehiring and said Huang “did nothing wrong,” though the board’s independent investigation will continue. The reversal lifted tech stocks at the start of the short week, and by Friday the battered AI trade had steadied.</p>",
+            "sources": [
+              {
+                "name": "NVIDIA",
+                "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+              },
+              {
+                "name": "Ars Technica",
+                "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/"
+              }
+            ]
+          },
+          {
+            "headline": "North America: Congress returns facing a Dec. 11 shutdown deadline",
+            "body": "<p>Lawmakers return this week with government funding set to run out on Dec. 11; Senate Republicans need Democratic votes, and Democrats are divided over whether to restrict money for the Iran war now or wait until they take control in January. The House is also expected to vote on the Senate-passed permitting overhaul. Senate Democrats pick their next leader by secret ballot on Tuesday, Chuck Schumer against Chris Van Hollen, while House Democrats line up behind Hakeem Jeffries to lead a historically large majority.</p>",
+            "sources": [
+              {
+                "name": "NPR",
+                "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
+              }
+            ]
+          },
+          {
+            "headline": "South America: Venezuela’s talks close round four; round five Dec. 10",
+            "body": "<p>The U.S.-sponsored talks between the Chavista government and the opposition delegation closed their fourth round in Caracas on Nov. 23 with modest commitments: reviewing the political parties law, reforming the anti-hatred and organized-crime laws used against opponents, regularizing media licenses and pursuing Venezuela’s gold held in Britain. New elections, a new National Electoral Council and political prisoners were not on the list, though opposition negotiator Dinorah Figuera says she is pushing to add “the electoral path.” The fifth round begins Dec. 10.</p>",
+            "sources": [
+              {
+                "name": "El País",
+                "url": "https://english.elpais.com/international/2026-11-24/dialogue-table-in-venezuela-commits-to-reviewing-the-status-of-political-parties.html"
+              },
+              {
+                "name": "El Nacional",
+                "url": "https://www.elnacional.com/2026/11/gobierno-y-oposicion-fijan-para-el-10-de-diciembre-el-quinto-ciclo-de-negociaciones/"
+              }
+            ]
+          },
+          {
+            "headline": "South America: Argentina bans money-printing for the treasury",
+            "body": "<p>Argentina’s Chamber of Deputies gave final approval on Thursday, 141 to 0 with 99 abstentions, to a law barring the Central Bank from printing money to fund government spending and defining its core mission as protecting the value of the peso. The Senate also passed, 43 to 29, a bill to suspend primaries before the October 2027 presidential election, which Buenos Aires Governor Axel Kicillof calls changing the rules to help Milei win. Inflation, above 200 percent in 2023, has fallen sharply under Milei, but poverty has risen and the economy is flirting with recession.</p>",
+            "sources": [
+              {
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending"
+              },
+              {
+                "name": "GeoPoliticsPulse",
+                "url": "https://geopoliticspulse.com/2026/11/28/argentina-weekly-briefing-2026-11-28/"
+              }
+            ],
+            "why": "For a libertarian, this is the headline of the week: a legal wall between the printing press and the treasury."
+          },
+          {
+            "headline": "South America: Lula picks a banker, markets cheer, Washington targets Brazil",
+            "body": "<p>Brazil’s President Lula named Bradesco chairman Luiz Carlos Trabuco, 75, as finance minister for his next term, and on Thursday the Ibovespa jumped 6 percent while the real strengthened. The same week the U.S. Trade Representative proposed new duties on Brazilian sugar and a 10 percent tariff on Brazilian aircraft, with public comments due Dec. 30 and a hearing on Jan. 14.</p>",
+            "sources": [
+              {
+                "name": "Agência Brasil",
+                "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-11/banker-luiz-carlos-trabuco-be-brazils-new-finance-minister"
+              },
+              {
+                "name": "USTR",
+                "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
+              }
+            ]
+          },
+          {
+            "headline": "Oceania: New Zealand’s final count leaves Luxon one seat short",
+            "body": "<p>Friday’s official count of nearly 485,000 special votes cost National two seats, leaving Prime Minister Christopher Luxon’s coalition with ACT and New Zealand First at 65 of 130 seats, one short of a majority. Labour holds 36, the Greens 17 and Te Pāti Māori 5, making the new centrist Opportunity party, with 7 seats, the kingmaker. Luxon has opened formal talks with all three parties, and National can ask for recounts by Dec. 3 in three seats it lost narrowly, including Wairarapa by 81 votes.</p>",
+            "sources": [
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results"
+              },
+              {
+                "name": "RNZ",
+                "url": "https://www.rnz.co.nz/news/election-2026-results"
+              }
+            ]
+          },
+          {
+            "headline": "Oceania: Australia seals security treaties with Solomons, Fiji and Vanuatu",
+            "body": "<p>Prime Minister Anthony Albanese and Solomon Islands Prime Minister Matthew Wale signed a treaty in Canberra on Nov. 25 that names Australia the Solomons’ primary security partner and bars any foreign military or security base there; Wale says his country’s secret 2022 security pact with China is still under review. Fiji’s first military alliance, the Vuvale Union with Australia, took effect on Nov. 26, and Vanuatu’s Nakamal Agreement followed on Nov. 27.</p>",
+            "sources": [
+              {
+                "name": "The Defense Post",
+                "url": "https://thedefensepost.com/2026/11/26/australia-solomon-islands-treaty/"
+              },
+              {
+                "name": "Prime Minister of Australia",
+                "url": "https://www.pm.gov.au/media/entry-force-fiji-australia-vuvale-union-and-ocean-peace-alliance-veitacini-treaty"
+              },
+              {
+                "name": "Prime Minister of Australia",
+                "url": "https://www.pm.gov.au/media/entry-force-landmark-vanuatu-australia-nakamal-agreement"
+              }
+            ]
+          },
+          {
+            "headline": "Oceania: Papua New Guinea votes Wednesday on Bougainville’s independence",
+            "body": "<p>Papua New Guinea’s parliament is set to vote on Dec. 2 on whether to ratify Bougainville’s 2019 referendum, in which 97.7 percent chose independence; approval needs a three-quarters majority. The debate has been fierce: MP Belden Namah urged a no vote and said members who back separation should resign, while Oro Governor Gary Juffa urged colleagues to honor a vote he called free, fair and comprehensive. Under the 2001 peace agreement the referendum was non-binding, leaving the final word to parliament.</p>",
+            "sources": [
+              {
+                "name": "RNZ",
+                "url": "https://www.rnz.co.nz/news/pacific/2825651/png-parliament-nears-crucial-vote-on-bougainville-s-future"
+              },
+              {
+                "name": "NBC PNG",
+                "url": "https://www.nbc.com.pg/post/43018/bougainville-debate-continues"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-world.jpg",
+          "alt": "Vatican City: Pope Leo opens Advent with a call to “keep watch”",
+          "credit": "www.vaticannews.va",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "promises",
+        "title": "MAGA / MAHA promises kept",
+        "headline": "Gas falls, new tariffs proposed, Trump Accounts top $9 billion.",
+        "stories": [
+          {
+            "headline": "Lower energy costs: gas near $3.51 as the House takes up permitting",
+            "body": "<p>Promise: cut energy costs by building more. Action: the Senate-passed permitting overhaul, which speeds reviews for pipelines, power lines and mines, is headed for a House vote in the lame-duck session. Impact: AAA’s national average is about 3.51 dollars today, down 13 cents in a week and about 70 cents in a month, though still about 50 cents above a year ago; Florida averages about 3.33. Supporters expect lower bills; critics say the bill weakens environmental review.</p>",
+            "sources": [
+              {
+                "name": "AAA",
+                "url": "https://gasprices.aaa.com/"
+              },
+              {
+                "name": "NPR",
+                "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
+              }
+            ]
+          },
+          {
+            "headline": "Fair trade: new tariffs proposed on 14 economies",
+            "body": "<p>Promise: end unfair trade and bring factories home. Action: the U.S. Trade Representative found that 14 economies, including China, the EU, Japan, South Korea, Taiwan and India, keep structural excess factory capacity that burdens American commerce, and proposed tariffs to replace the duties the Supreme Court struck down. Impact: nothing yet; the rates need public comment and a January hearing. Supporters say overcapacity is real and costs American jobs; critics point to exit polls in which 66 percent said tariffs had hurt the economy, and Democrats plan to roll them back next year.</p>",
+            "sources": [
+              {
+                "name": "USTR",
+                "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+              },
+              {
+                "name": "NPR",
+                "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
+              }
+            ]
+          },
+          {
+            "headline": "Ownership for every child: Trump Accounts pass $9 billion",
+            "body": "<p>Promise: give every American child a financial stake. Action: Treasury has opened Trump Accounts for nearly 70 million children, and this week SpaceX pledged one share to every active account, Musk said he will match it, and he promised another SpaceX share to every child in America each year. Impact: deposits have passed 9 billion dollars, including more than 1 billion from over 3 million friends and family. Fans call it ownership for the next generation; skeptics note that families must claim the accounts and that the gains depend on the markets.</p>",
+            "sources": [
+              {
+                "name": "Trump Accounts",
+                "url": "https://trumpaccounts.gov/news/friends-and-family-contributions-cross-one-billion/"
+              },
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
+              }
+            ]
+          },
+          {
+            "headline": "MAHA: dyes on the way out and 18 SNAP waivers signed",
+            "body": "<p>Promise: get chemicals and junk out of the food supply. Action: HHS says 40 percent of the food industry has pledged to drop synthetic dyes, the dairy industry has pledged dye-free ice cream by 2028, and 18 state waivers now limit what SNAP can buy. Impact: the changes are still phasing in, mostly through voluntary pledges. Supporters see real momentum; critics say pledges are not rules and question the agenda’s changes to the childhood vaccine schedule.</p>",
+            "sources": [
+              {
+                "name": "HHS",
+                "url": "https://www.hhs.gov/maha-wins/index.html"
+              }
+            ]
+          },
+          {
+            "headline": "Peace through strength: a nuclear pledge, but no truce yet",
+            "body": "<p>Promise: end the wars. Action: envoy Jared Kushner says Putin “has agreed not to use nuclear weapons,” and the President urged Moscow to pull back “all Military aggression” so a deal can be made quickly; in the Gulf the Navy keeps the southern Hormuz route open. Impact: no ceasefire in Ukraine, talks stuck on territory, and tankers still striking mines. Supporters say pressure is working; critics say the wars are dragging on.</p>",
+            "sources": [
+              {
+                "name": "Forum Geopolitica",
+                "url": "https://forumgeopolitica.com/article/russia-ukraine-the-week-in-brief-2229-november-2026"
+              },
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-promises.jpg",
+          "alt": "Lower energy costs: gas near $3.51 as the House takes up permitting",
+          "credit": "media.npr.org",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "musk",
+        "title": "Musk world",
+        "headline": "Tesla’s best week in 18 months; FCC clears Starmind.",
+        "stories": [
+          {
+            "headline": "Tesla’s best week in 18 months, on merger hopes and a German toolmaker",
+            "body": "<p>Tesla closed Friday at exactly 400 dollars, up 5.2 percent on the day and nearly 16 percent for the holiday week, its best week since May 2025. A German competition filing shows Tesla pursuing EMAG, a machine-tool maker near Stuttgart whose systems cut precision gears for robot actuators, as early Optimus production begins in Fremont. The Wall Street Journal reports Tesla and SpaceX are nearing an all-stock merger, with investors expecting a premium of about 20 percent, roughly 3.6 SpaceX shares per Tesla share at Friday’s prices; Thursday’s annual meeting has no merger vote on the agenda.</p>",
+            "sources": [
+              {
+                "name": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-clocks-best-week-195554419.html"
+              },
+              {
+                "name": "Stock Analysis",
+                "url": "https://stockanalysis.com/news/spacex-tesla-merger-close-all-stock-deal/"
+              },
+              {
+                "name": "EVX News",
+                "url": "https://evxnews.com/stock-watch-2026-11-27/"
+              }
+            ],
+            "why": "A merger needs a majority of all Tesla shares outstanding, not just of votes cast, and Musk, on both sides of the table, is kept out of the talks."
+          },
+          {
+            "headline": "SpaceX: FCC clears a million data-center satellites; Google wants more",
+            "body": "<p>The FCC on Wednesday authorized SpaceX’s Starmind constellation of up to 1 million AI computing satellites, over objections from Amazon, Viasat and astronomers. On Saturday Musk said Google wants to rent more SpaceX computing capacity, on top of a deal already paying 920 million dollars a month through June 2029. SpaceX stock rose 4.5 percent for the week to 133.59 dollars after a midweek low of 112.93, still just below its 135-dollar IPO price.</p>",
+            "sources": [
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+              },
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+              },
+              {
+                "name": "Longbridge",
+                "url": "https://longbridge.com/en/news/307088835"
+              }
+            ]
+          },
+          {
+            "headline": "Starshield limits over occupied Ukraine; an Iran claim SpaceX denies",
+            "body": "<p>Ukrainian officers told the Kyiv Independent that speed limits on SpaceX’s military Starshield service, applied only over Russian-occupied territory since October, are causing heavy drone losses and canceled strikes, and Zelensky confirmed the limits remain. Separately, the Washington Post reported that Iranian forces used SpaceX satellite internet in attacks on the U.S. military, a claim SpaceX and the Pentagon both deny.</p>",
+            "sources": [
+              {
+                "name": "Kyiv Independent",
+                "url": "https://kyivindependent.com/starshield-speed-restrictions-apply-only-to-russian-occupied-territories-hamper-ukraines-middle-strike-campaign-military-sources-say/"
+              },
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+              }
+            ],
+            "why": "Political risk around Starlink’s wartime role is now part of the SpaceX story for shareholders."
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-musk.jpg",
+          "alt": "Tesla’s best week in 18 months, on merger hopes and a German toolmaker",
+          "credit": "s.yimg.com",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "space",
+        "title": "Space",
+        "headline": "China flies Pakistan’s first astronaut; Mexico presses SpaceX on debris.",
+        "stories": [
+          {
+            "headline": "China flies its first foreign astronaut, Pakistan’s Zeeshan Ali, to Tiangong",
+            "body": "<p>Shenzhou-24 lifted off from Jiuquan on Nov. 25 carrying Pakistan’s Muhammad Zeeshan Ali, the first foreigner to visit China’s Tiangong station, and docked about three and a half hours later. Ali ran joint China–Pakistan experiments and landed today aboard Shenzhou-23 after five days in orbit. With the ISS due to retire around 2030, analysts see China opening its station to partners, and a Pakistani-built rover is due to fly on a Chinese Moon mission around 2028.</p>",
+            "sources": [
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space"
+              },
+              {
+                "name": "Space.com",
+                "url": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station"
+              },
+              {
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission"
+              }
+            ]
+          },
+          {
+            "headline": "Mexico seeks talks over Starship debris as Starbase plans 456 launches",
+            "body": "<p>Mexico’s President Claudia Sheinbaum wants a meeting of U.S. and Mexican airspace authorities to set when and how often SpaceX may use Mexican airspace, and “if necessary,” to discuss relocating the launch site. Mexican officials say debris from a Starship launch this month washed up at Playa Bagdad near Matamoros; SpaceX says the little found is “not clearly” its own. The dispute comes as SpaceX asks the FAA to raise Starbase’s limit from 25 launches a year to 456.</p>",
+            "sources": [
+              {
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/11/26/mexico-seeks-us-talks-about-suspected-spacex-debris"
+              },
+              {
+                "name": "El Economista",
+                "url": "https://www.eleconomista.com.mx/estados/spacex-cerca-tamaulipas-riesgos-mexico-advierte-aumento-lanzamientos-20261127-846064.html"
+              }
+            ]
+          },
+          {
+            "headline": "New Glenn targets Jan. 22 for its return; orbital data centers go mainstream",
+            "body": "<p>Blue Origin’s New Glenn, grounded since a May launchpad explosion, now targets no earlier than Jan. 22 for its return flight, two weeks later than planned, with a second mission penciled in for Feb. 20. Meanwhile the FCC’s approval of SpaceX’s Starmind network sets milestones of one satellite by 2033, 100,000 by 2035 and the full million by 2040, with rival plans from Blue Origin, Starcloud and others still pending; Google already flew test chips to orbit in October for its own Project Suncatcher.</p>",
+            "sources": [
+              {
+                "name": "Starlust",
+                "url": "https://starlust.org/blue-origins-new-glenn-2027-return-flight-delayed-by-couple-of-weeks/"
+              },
+              {
+                "name": "Communications Daily",
+                "url": "https://communicationsdaily.com/news/2026/11/27/SpaceX-Gets-FCC-Approval-for-Starmind-Orbital-Data-Centers-2611250047"
+              },
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-space.jpg",
+          "alt": "China flies its first foreign astronaut, Pakistan’s Zeeshan Ali, to Tiangong",
+          "credit": "i.guim.co.uk",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "nasa",
+        "title": "NASA",
+        "headline": "Cygnus launches; nuclear Mars ship locked in; Voyager still silent.",
+        "stories": [
+          {
+            "headline": "Cygnus “S.S. Jim Lovell” reaches the station Tuesday",
+            "body": "<p>Northrop Grumman’s CRS-25 Cygnus XL, named for the late Apollo 13 commander Jim Lovell, launched Sunday at 10:47 a.m. Eastern on a Falcon 9 from Cape Canaveral with about 11,000 pounds of cargo. Astronauts Jessica Watkins and Luke Delaney will catch it with the Canadarm2 around 2:35 a.m. Tuesday. Aboard are experiments on cancer drug delivery, muscle loss and radiation sensing, plus crop research for Moon and Mars missions; Cygnus stays until May 2027.</p>",
+            "sources": [
+              {
+                "name": "NASA",
+                "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+              },
+              {
+                "name": "NASA Science",
+                "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
+              }
+            ]
+          },
+          {
+            "headline": "SR-1 Freedom: NASA locks in its nuclear-powered Mars ship",
+            "body": "<p>NASA and the Energy Department finished a major design review for Space Reactor-1 Freedom, targeted for late 2028 as the first demonstration of nuclear electric propulsion in deep space. It will use fission and solar power to deliver SkyFall, a capsule carrying three helicopters to scout Martian geology and search for buried ice, and engineers chose a shorter boom between reactor and spacecraft to save weight. Program director Steve Sinacore calls it “the first freight run on the railroad of the solar system.”</p>",
+            "sources": [
+              {
+                "name": "NASA",
+                "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+              }
+            ]
+          },
+          {
+            "headline": "Voyager 1 still silent; an Artemis III astronaut visits the VAB",
+            "body": "<p>Voyager 1 has sent only a bare carrier signal, with no science or engineering data, since Nov. 14, though NASA used that signal to confirm it reached one light-day, about 16.1 billion miles, on Nov. 19. Engineers suspect the computer that packages the data, as in a similar 2023 episode, and with a 48-hour round trip for every command, the diagnosis may take weeks. In Florida, Artemis III mission specialist Andre Douglas toured the Vehicle Assembly Building; his 2027 flight will test docking with commercial lunar landers in Earth orbit before Artemis IV lands.</p>",
+            "sources": [
+              {
+                "name": "NASA Science",
+                "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
+              },
+              {
+                "name": "NASA",
+                "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-nasa.jpg",
+          "alt": "Cygnus “S.S. Jim Lovell” reaches the station Tuesday",
+          "credit": "www.nasa.gov",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "catholic",
+        "title": "Catholic",
+        "headline": "Wenski in Key West and Caymans; Madrid martyrs; Congo tensions.",
+        "stories": [
+          {
+            "headline": "Miami: Archbishop Wenski consecrates a Key West altar, then visits the Caymans",
+            "body": "<p>Archbishop Thomas Wenski was scheduled to consecrate the new altar of Key West’s Basilica of St. Mary Star of the Sea on Saturday morning, with the Pope’s nuncio to the United States, Archbishop Gabriele Caccia, present. The same day he was to begin his first pastoral visit to the Cayman Islands, whose Catholics the Holy See entrusted to Miami this month after 26 years under Detroit with meetings with parish and school leaders at St. Ignatius in George Town and a Sunday Mass there.</p>",
+            "sources": [
+              {
+                "name": "Archdiocese of Miami",
+                "url": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_179584322719008"
+              },
+              {
+                "name": "Radio Cayman",
+                "url": "https://www.radiocayman.gov.ky/news/st-ignatius-catholic-church-and-school-to-welcome-archbishop-thomas-wenski-to-the-cayman-islands"
+              }
+            ]
+          },
+          {
+            "headline": "Miami: Wenski tells the bishops young Catholics seek “reenchantment”",
+            "body": "<p>Archbishop Wenski told the U.S. bishops in Baltimore that young people who kneel for Communion and seek out the Traditional Latin Mass are searching for “reenchantment,” a rediscovery of the sacred after decades of secularization, drawing on philosopher Charles Taylor’s A Secular Age. Closer to home, Catholic Charities’ Matthew 25 pantry still needs food for more than 1,700 families through Christmas as federal deliveries shrink.</p>",
+            "sources": [
+              {
+                "name": "Archdiocese of Miami",
+                "url": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_archdiocese-of-miami-archbishop-wenski-on-the-latin-mass-and-kneeling-for-holy-communion"
+              },
+              {
+                "name": "Archdiocese of Miami",
+                "url": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_archdiocese-of-miami-catholic-charities-faces-rising-food-demand-as-holidays-approach"
+              }
+            ],
+            "why": "For a music director: the reverence young people are asking for is something sacred music can serve directly."
+          },
+          {
+            "headline": "Africa: Congo’s bishops protest a banned youth Mass and a tear-gassed march",
+            "body": "<p>Congo’s bishops condemned police for blocking young people from a Christ the King youth Mass at Kinshasa’s Tata Raphaël Stadium on Nov. 22, calling it a violation of religious freedom and of the 2016 agreement between the Holy See and Congo. A day later police tear-gassed a peaceful march in Lubumbashi over a seminary dispute after surrounding Archbishop Fulgence Muteba’s home; Cardinal Fridolin Ambongo called it intimidation meant to silence the Church. After meeting the nuncio, the government said the Church remains “a historic partner of the State.”</p>",
+            "sources": [
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78476-AFRICA_DR_CONGO_Bishops_The_Church_is_not_a_political_enemy"
+              },
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78471-AFRICA_DR_CONGO_Tensions_between_authorities_and_Catholic_Church_leaders_following_ban_on_demonstrations"
+              },
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78480-AFRICA_DR_CONGO_Government_reaffirms_Catholic_Church_s_role_as_a_historic_partner_of_the_State"
+              }
+            ]
+          },
+          {
+            "headline": "Europe: Eleven Madrid martyrs beatified, nine of them seminarians",
+            "body": "<p>Cardinal Marcello Semeraro beatified Ignacio Aláez Vaquero and ten companions in Madrid’s Almudena Cathedral on Saturday: nine seminarians, a priest, Julio Pardo, and a layman, Liberato Moralejo, killed “in hatred of the faith” during the Spanish Civil War. Blessed Ignacio, a 22-year-old philosophy student who also sculpted, painted and wrote poetry, was arrested at home with his father in November 1936 and found dead the next day.</p>",
+            "sources": [
+              {
+                "name": "Vatican News",
+                "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-semeraro-beatification-mass-spain-martyrs-alaez-vaquero.html"
+              },
+              {
+                "name": "Catholic Culture",
+                "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71398"
+              }
+            ]
+          },
+          {
+            "headline": "Asia: A Maryknoll bridge to North Korea dies at 93",
+            "body": "<p>Maryknoll Father Gerard Hammond, known in Korea as Ham Je-do, died on Nov. 24 in Cheongju after 66 years of priesthood and more than 60 humanitarian missions to North Korea, made at a time when no South Korean bishop could cross the 38th parallel. In Hong Kong, Cardinal Stephen Chow’s Advent letter gives the diocese its next theme, “Journeying Together in Discernment,” and says listening to the Spirit “is not optional.”</p>",
+            "sources": [
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78477-ASIA_SOUTH_KOREA_Father_Hammond_after_66_years_of_mission_for_reconciliation_between_North_and_South_Korea_dies_at_93"
+              },
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78492-Listening_to_the_Spirit_is_not_optional_Cardinal_Chow_s_Advent_Letter_recalls_what_guides_the_Church_on_its_synodal_journey"
+              }
+            ]
+          },
+          {
+            "headline": "Americas: Farewell to Fr. Piotr Nawrot, who revived the mission music",
+            "body": "<p>Fr. Piotr Nawrot, a Polish Divine Word missionary and musicologist, died on Nov. 24 in Świecie, Poland, at 71. For more than 30 years he transcribed and brought back to life the Baroque sacred music kept by the Chiquitano and Moxeño peoples of Bolivia’s old Jesuit missions, a calling that began with the 1986 film The Mission.</p>",
+            "sources": [
+              {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.org/en/news/78485-From_Morricone_s_film_score_to_the_musical_manuscripts_of_the_Reductions_Farewell_to_Father_Piotr_Nawrot_musicologist_of_the_missions"
+              }
+            ],
+            "why": "For a church musician: he spent three decades transcribing the sacred music of the Jesuit reductions so it could be sung again."
+          },
+          {
+            "headline": "Appointments: Sion, Lugano, Cardiff-Menevia, prison ministry and protocol",
+            "body": "<p>Bishop Alain de Raemy, 67, a former chaplain of the Swiss Guard and apostolic administrator of Lugano, becomes bishop of Sion, Switzerland, succeeding Bishop Jean-Marie Lovey. Abbot General Mauro-Giuseppe Lepori, 67, a Lugano native who has led the Cistercian Order since 2010, becomes bishop of Lugano. Fr. Benedict Oladipo Koledoye, a Nigerian-born canon lawyer and chancellor of Cardiff-Menevia, becomes its auxiliary bishop. Archbishop Jorge García Cuerva of Buenos Aires will coordinate the Holy See’s prison pastoral service, Msgr. Gabriel Viola, an Argentine diplomat, becomes head of protocol at the Secretariat of State, and the Pope accepted the resignations of Bishop Thomas Aquinas Lephonse of Coimbatore and Bishop Theodore Mascarenhas of Daltonganj, both in India.</p>",
+            "sources": [
+              {
+                "name": "Holy See Press Office",
+                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/25/261125d.html"
+              },
+              {
+                "name": "Holy See Press Office",
+                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/28/261128c.html"
+              },
+              {
+                "name": "Holy See Press Office",
+                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/24/261124a.html"
+              }
+            ]
+          }
+        ],
+        "imageUrl": "http://www.miamiarch.org/atimo_s/articles_images/2026/11/Livestream-Basilica-St-Mary-Star-of-the-Sea_1795843248.png"
+      },
+      {
+        "id": "signs",
+        "title": "Signs of the times",
+        "headline": "Countdown posted Nov. 29; Eduardo Nov. 27; Medjugorje Nov. 25.",
+        "stories": [
+          {
+            "headline": "Countdown to the Kingdom: latest posts early Sunday, Nov. 29",
+            "body": "<p>Countdown to the Kingdom’s latest posts went up early Sunday, Nov. 29: new messages attributed to Pedro Regis, a 1976 prophecy given to Fr. Michael Scanlan, a reflection by Dr. Ralph Martin titled “Darkness to Glory,” and a message to Eduardo Ferreira on the Miraculous Medal. Earlier in the week it posted the Medjugorje message and Mark Mallett’s essay “When Gaming Is Not a Game,” on video games and young men after the release of Grand Theft Auto VI. Fr. Scanlan’s prophecy asks whether believers are ready to see the economy fail and church doors “nailed shut,” and calls them to deeper trust in Christ and in one another.</p>",
+            "sources": [
+              {
+                "name": "Countdown to the Kingdom",
+                "url": "https://www.countdowntothekingdom.com/"
+              },
+              {
+                "name": "Countdown to the Kingdom",
+                "url": "https://www.countdowntothekingdom.com/fr-scanlan-prophecy-of-1976/"
+              }
+            ],
+            "why": "These are private revelations and commentary; the Church binds no one to believe them, and discernment is the right posture."
+          },
+          {
+            "headline": "Latest Marian message, Nov. 27, to Eduardo Ferreira: the Miraculous Medal",
+            "body": "<p>On the Nov. 27 feast of Our Lady of the Miraculous Medal, Brazilian visionary Eduardo Ferreira reported Our Lady asking that the medal be worn “not merely as an object of devotion, but as a sign of faith, protection, and trust in my maternal intercession,” and inviting the faithful to “pray with perseverance.” The feast recalls Saint Catherine Labouré’s 1830 visions in Paris; Pope Leo XIII instituted it in 1894. Ferreira, from Santa Catarina state, reports messages on the 12th of each month and occasionally on other dates.</p>",
+            "sources": [
+              {
+                "name": "Countdown to the Kingdom",
+                "url": "https://www.countdowntothekingdom.com/eduardo-on-the-miraculous-medal/"
+              }
+            ]
+          },
+          {
+            "headline": "Medjugorje, Nov. 25: “Unite with me in prayer for peace”",
+            "body": "<p>Through visionary Marija, the Nov. 25 message reads: “Dear children! In this time of grace, I am calling you to unite with me in prayer for peace. Do not lose hope, little children, and be love for all those who have lost the meaning of living. Open your hearts to the working of the Holy Spirit to prepare and guide you in the expectation of the birth of Jesus.” Since the Vatican’s 2024 nihil obstat, the monthly messages are published with ecclesiastical approval; the next comes on Christmas Day.</p>",
+            "sources": [
+              {
+                "name": "Countdown to the Kingdom",
+                "url": "https://www.countdowntothekingdom.com/marija-in-this-time-of-grace-2/"
+              }
+            ],
+            "why": "An Advent message: peace, hope for the despairing, and joy as a witness."
+          },
+          {
+            "headline": "Pedro Regis this month: “A great storm is coming”",
+            "body": "<p>Messages attributed to Brazilian seer Pedro Regis this month carry a sharper tone. On Nov. 21: “The path to Heaven passes through Calvary,” and a “Great Storm” will strike “the Great Ship,” the Church. On Nov. 19: “The Earth will change its appearance. Rivers will change their course,” paired with “Nothing is lost. Take courage!” The Church has not approved these messages, so read them with discernment, alongside the constant counsel of the Rosary, Scripture and the Eucharist.</p>",
+            "sources": [
+              {
+                "name": "Countdown to the Kingdom",
+                "url": "https://www.countdowntothekingdom.com/pedro-a-great-storm-is-coming/"
+              },
+              {
+                "name": "Countdown to the Kingdom",
+                "url": "https://www.countdowntothekingdom.com/pedro-the-earth-will-change-its-appearance/"
+              }
+            ]
+          },
+          {
+            "headline": "Pope Francis’s private diary: “moments in which the devil made himself present”",
+            "body": "<p>The Private Diary of Pope Francis, released Nov. 24 in five languages and compiled by Cardinal Víctor Manuel Fernández, gathers entries from 1992 to August 2024. In it Francis described physical and auditory encounters with the devil and a vision of “the entrance to hell” at the height of Chile’s abuse crisis in 2018, and in his final entry he wrote, “I beg the Virgin to protect and help me.”</p>",
+            "sources": [
+              {
+                "name": "Archdiocese of Miami / OSV News",
+                "url": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_archdiocese-of-miami-pope-francis-diary-details-spiritual-battles"
+              }
+            ]
+          },
+          {
+            "headline": "Eucharistic sign: Guatemala’s host is still under study",
+            "body": "<p>In Cuilapa, Guatemala, a consecrated host that a teenager removed from his mouth at a July 30 school Mass was placed in water to dissolve; by Aug. 6 it had not dissolved and showed red stains. Bishop José Cayetano Parra’s team, a biologist, a physician, a psychologist, a nurse, a layperson and an outside priest, is testing whether the stain is blood, and no results have been released. Even if the findings are positive, only the Holy See can declare a miracle.</p>",
+            "sources": [
+              {
+                "name": "EWTN News",
+                "url": "https://www.ewtnnews.com/world/americas/diocese-in-guatemala-investigates-alleged-eucharistic-miracle-involving-host-with-reddish-stains"
+              },
+              {
+                "name": "ZENIT",
+                "url": "https://zenit.org/2026/11/03/everything-that-is-known-about-the-alleged-eucharistic-miracle-in-guatemala/"
+              }
+            ]
+          },
+          {
+            "headline": "Returning to the faith: campus baptisms, and England’s pews keep filling",
+            "body": "<p>UniteUS closed its fall college tour at Belmont University in Nashville with 329 decisions for Christ and baptisms outside the hall, after nights at Pepperdine, Appalachian State, South Alabama and the University of Miami. In England, the Church of England’s latest statistics show a fifth straight year of growth, with 1.03 million regular worshippers, Christmas attendance up 5.2 percent and adult baptisms up by more than 1,000 for a second year.</p>",
+            "sources": [
+              {
+                "name": "CBN News",
+                "url": "https://cbn.com/news/us/hungry-jesus-329-people-give-their-lives-christ-revival-belmont-university"
+              },
+              {
+                "name": "Church of England",
+                "url": "https://www.churchofengland.org/news/church-attendance-grows-fifth-year-row-0"
+              }
+            ]
+          },
+          {
+            "headline": "Digital money watch: the digital euro races a Christmas deadline",
+            "body": "<p>European Parliament and Council negotiators meet on Dec. 3 and Dec. 16 to try to finish the digital euro law by year-end. The open questions are merchant fees, who sets limits on how much each person may hold, and access for people under foreign sanctions; the ECB wants a 12-month pilot from the second half of 2027 and possible first issuance in 2029.</p>",
+            "sources": [
+              {
+                "name": "Streamcode",
+                "url": "https://streamcode.gr/en/news/2026-11-26-digital-euro-trilogue-december-meetings-fees-holding-limits/"
+              }
+            ],
+            "why": "Watch the holding limits: they decide how much money could move from bank accounts into central-bank wallets, which is where privacy and control concerns concentrate."
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-signs.jpg",
+          "alt": "Countdown to the Kingdom: latest posts early Sunday, Nov. 29",
+          "credit": "www.countdowntothekingdom.com",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "miami",
+        "title": "Miami",
+        "headline": "Gables tree lighting, parade Dec. 6; gospel at the Arsht Dec. 12.",
+        "stories": [
+          {
+            "headline": "This weekend: tree lightings, the Junior Orange Bowl parade, Nights of Lights",
+            "body": "<p>Coral Gables lights its Christmas tree at City Hall on Friday, Dec. 4, opening Holiday Park, and the 78th Junior Orange Bowl holiday parade rolls down Miracle Mile on Sunday at 5 p.m. Pinecrest Gardens’ Nights of Lights runs Dec. 4 to 27 with carolers on opening night, Zoo Miami has family light nights starting Dec. 5, and Fairchild’s NightGarden adds skating on real ice under the palms through Jan. 3.</p>",
+            "sources": [
+              {
+                "name": "Coral Gables Gazette",
+                "url": "https://gables-gazette.com/coral-gables-packs-its-biggest-holiday-events-into-one-weekend/"
+              },
+              {
+                "name": "The Miami Moms",
+                "url": "https://themiamimoms.com/miami-holiday-lights-christmas-parks-and-tree-lightings-2026/"
+              },
+              {
+                "name": "Miami Kids Magazine",
+                "url": "https://www.miamikidsmagazine.com/events/december-2026"
+              }
+            ]
+          },
+          {
+            "headline": "Christian music: gospel at the Arsht Dec. 12, free carols Dec. 17 and 20",
+            "body": "<p>Pastor Marc Cooper and Friends bring “Sounds of Christmas: A South Florida Gospel Celebration” to the Arsht Center on Dec. 12, pay what you can, with free tickets available. Church of the Epiphany offers a free choir-and-orchestra concert, “O Holy Night,” on Thursday, Dec. 17, and True Vine Missionary Baptist Church hosts a free outdoor community Christmas concert with guest choirs on Sunday, Dec. 20.</p>",
+            "sources": [
+              {
+                "name": "Adrienne Arsht Center",
+                "url": "https://www.arshtcenter.org/tickets/2026-2027/arsht-for-miami/sounds-of-christmas-a-south-florida-gospel-celebration/"
+              },
+              {
+                "name": "Eventbrite",
+                "url": "https://www.eventbrite.com/e/free-christmas-concert-o-holy-night-tickets-2004784905620"
+              },
+              {
+                "name": "Eventbrite",
+                "url": "https://www.eventbrite.com/e/community-christmas-concert-tickets-2005383897220"
+              }
+            ]
+          },
+          {
+            "headline": "Lights on the beach, and cheaper gas for the drive",
+            "body": "<p>Miami Beach’s free Holiday Festival of Lights comes to Lummus Park on Dec. 12 and 13 and again Dec. 19 and 20. Filling up for the trips is getting easier: Florida’s average is about 3.33 dollars a gallon, down 13 cents in a week.</p>",
+            "sources": [
+              {
+                "name": "City of Miami Beach",
+                "url": "https://events.miamibeachfl.gov/event/miami-beach-holiday-festival-of-lights/2026-12-12/"
+              },
+              {
+                "name": "AAA",
+                "url": "https://gasprices.aaa.com/?state=FL"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-miami.jpg",
+          "alt": "This weekend: tree lightings, the Junior Orange Bowl parade, Nights of Lights",
+          "credit": "gables-gazette.com",
+          "sourceUrl": ""
+        }
+      },
+      {
+        "id": "pick-me-up",
+        "title": "Pick-me-up",
+        "headline": "Giannis scores 36 off the bench; Star Wars trailers loom.",
+        "stories": [
+          {
+            "headline": "Giannis off the bench for 36 as the Heat win nine of ten",
+            "body": "<p>Playing through a sore Achilles and coming off the bench for the first time since 2015, Giannis Antetokounmpo scored 36 on 13-of-23 shooting Sunday in a 124-119 win at Cleveland, a Heat record for a reserve, and became the fastest player in franchise history to 500 points, passing LeBron James. Friday at Madison Square Garden he had 22 points and 23 rebounds and Bam Adebayo scored 25 as Miami beat the Knicks 108-105 in the NBA Cup, ending New York’s six-game streak. The seven-game run ended Wednesday in a 111-104 loss at Philadelphia, but at 12-7 Miami has won nine of ten, and the Hawks visit Tuesday.</p>",
+            "sources": [
+              {
+                "name": "Basketnews",
+                "url": "https://basketnews.com/news-260436-giannis-breaks-historic-lebron-wade-miami-heat-records-after-coming-off-the-bench.html"
+              },
+              {
+                "name": "NBA.com",
+                "url": "https://www.nba.com/game/mia-vs-nyk-0022600064"
+              },
+              {
+                "name": "NBA.com",
+                "url": "https://www.nba.com/game/mia-vs-phi-0022600055"
+              }
+            ]
+          },
+          {
+            "headline": "Star Wars: trailer watch as CCXP nears; a new Starfighter photo",
+            "body": "<p>Fans expect trailers for Ahsoka Season 2, premiering Jan. 20, and Shawn Levy’s Star Wars: Starfighter, opening May 28, 2027, as soon as Brazil’s CCXP convention next weekend. Levy posted a new set photo with Ryan Gosling, and David Fincher confirmed he once circled a Star Wars film in Kathleen Kennedy’s early days at Lucasfilm.</p>",
+            "sources": [
+              {
+                "name": "Star Wars News Net",
+                "url": "https://www.starwarsnewsnet.com/2026/11/this-week-in-a-galaxy-far-far-away-starfighter-crumbs-a-thank-you-to-our-readers-and-trailer-anticipation.html"
+              },
+              {
+                "name": "Jedi News",
+                "url": "https://www.jedinews.com/film-music-tv/articles/shawn-levy-shares-new-behind-the-scenes-photo-from-star-wars-starfighter/"
+              }
+            ]
+          }
+        ],
+        "image": {
+          "src": "images/2026-11-30-morning-pick-me-up.jpg",
+          "alt": "Giannis off the bench for 36 as the Heat win nine of ten",
+          "credit": "basketnews.com",
+          "sourceUrl": ""
+        }
+      }
+    ],
+    "audio": "audio/2026-11-30-morning.mp3"
+  },
+  {
     "id": "2026-11-23-morning",
     "date": "2026-11-23",
     "slot": "morning",
@@ -5573,941 +6522,5 @@
       }
     ],
     "audio": "audio/2026-10-28-evening.mp3"
-  },
-  {
-    "id": "2026-10-28-morning",
-    "date": "2026-10-28",
-    "slot": "morning",
-    "label": "Wednesday morning",
-    "generatedAt": "2026-10-28T07:40:00-04:00",
-    "schema": 2,
-    "topLine": "Pope Leo back in the square; Netanyahu’s bloc at 54; Oleshky truce holds; Heat at Atlanta tonight.",
-    "beats": [
-      {
-        "id": "world",
-        "title": "World",
-        "headline": "Pope back in square; Israel count; Abiy, Isaias in Moscow.",
-        "stories": [
-          {
-            "headline": "Vatican City: Pope Leo back in St. Peter’s Square for the audience",
-            "body": "<p>Pope Leo rode the popemobile through St. Peter’s Square this morning, Rome time, and gave his Wednesday catechesis outdoors. Continuing his series on Gaudium et Spes, he said faith “enriches and brings to fulfillment every culture it encounters” and must itself “become a culture that is shaped by Christ.” Beforehand he met Mercedes-Benz executives marking a century of the Popemobile, urging that technology serve human dignity, creation and the common good.</p>",
-            "sources": [
-              {
-                "name": "Vatican News",
-                "url": "https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-xiv-general-audience-gaudium-spes-culture-faith.html"
-              },
-              {
-                "name": "Vatican News",
-                "url": "https://www.vaticannews.va/en/pope/news/2026-10/pope-greets-mercedes-benz-executives.html"
-              }
-            ],
-            "why": "The catechesis series on the Council’s Gaudium et Spes continues weekly ahead of the Nov. 6 trip to South America."
-          },
-          {
-            "headline": "Vatican City: Cardinal Romeo’s funeral this morning; the Pope’s November calendar",
-            "body": "<p>The funeral of Cardinal Paolo Romeo, Palermo’s archbishop from 2006 to 2015, is at 11 a.m. Rome time, 6 a.m. Eastern, in Acireale’s cathedral. In his condolence telegram, Pope Leo called him a “dear brother who generously served the Gospel,” recalling his years as papal representative in Haiti, Colombia, Canada and Italy. The Vatican also released the Pope’s liturgies ahead: All Souls’ Mass at Rome’s Verano Cemetery on Nov. 2, a Mass for deceased cardinals and bishops on Nov. 5, then the Nov. 6–17 trip to Uruguay, Argentina and Peru.</p>",
-            "sources": [
-              {
-                "name": "Vatican News",
-                "url": "https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-xiv-cardinal-archbishop-emeritus-palermo-telegram-death.html"
-              },
-              {
-                "name": "Holy See Press Office",
-                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/10/27/261027a.html"
-              },
-              {
-                "name": "Diocese of Acireale",
-                "url": "https://www.diocesiacireale.it/events/acireale-basilica-cattedrale-funerale-di-sua-em-za-rev-ma-il-signor-cardinale-paolo-romeo-arcivescovo-emerito-di-palermo/"
-              }
-            ]
-          },
-          {
-            "headline": "Vatican City: Saint Peter’s Basilica turns 400 on Nov. 18",
-            "body": "<p>On returning from South America, the Pope will celebrate Mass on Nov. 18 for the fourth centenary of the dedication of Saint Peter’s Basilica, consecrated in 1626. On Dec. 8 he goes to Piazza di Spagna for the traditional act of veneration of Mary Immaculate. The trip itself will include a meeting with survivors of clergy abuse, the Vatican confirmed Tuesday.</p>",
-            "sources": [
-              {
-                "name": "Vatican News",
-                "url": "https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-to-celebrate-all-souls-mass-at-rome-s-verano-cemetery.html"
-              },
-              {
-                "name": "The Washington Post (AP)",
-                "url": "https://www.washingtonpost.com/world/2026/10/27/vatican-pope-abuse-trip/69daec20-d220-11f1-9931-2a41b76fc976_story.html"
-              }
-            ]
-          },
-          {
-            "headline": "Africa: Abiy and Isaias both in Moscow as Russia offers to mediate",
-            "body": "<p>The third Russia–Africa summit opens today in Moscow with 48 countries taking part, 22 led by heads of state. Ethiopia’s Prime Minister Abiy Ahmed meets Putin today; Eritrea’s President Isaias Afwerki, who arrived Tuesday, sees him Friday. Russia has offered a venue for Ethiopia–Eritrea contacts, and China says a special envoy will tour the region, but neither neighbor has accepted. On the ground, federal forces captured senior Tigrayan commander Maj. Gen. Yohannes Woldegiyorgis on Oct. 26, while Fano militias in Amhara attack the supply roads into Tigray.</p>",
-            "sources": [
-              {
-                "name": "The Abay Times",
-                "url": "https://abaytimes.com/politics/isaias-arrives-in-moscow-as-putin-schedules-talks-with-abiy"
-              },
-              {
-                "name": "The Japan Times (Bloomberg)",
-                "url": "https://www.japantimes.co.jp/news/2026/10/28/world/politics/putin-africa-moscow-summit/"
-              },
-              {
-                "name": "Critical Threats",
-                "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/october-27-2026"
-              }
-            ],
-            "why": "Both leaders in one city is the closest the two sides have come to talks since ties broke down; Ethiopia says it will talk only on three conditions."
-          },
-          {
-            "headline": "Africa: Ebola outbreak is now the world’s second largest ever recorded",
-            "body": "<p>With 10,060 confirmed cases and 4,887 deaths, Congo’s Bundibugyo outbreak is now the second-largest Ebola epidemic on record, and more than 2,700 of the infected are children, Save the Children says. A nurse was killed in an attack on health workers answering an alert. Kenya has nine linked cases, and Nigeria’s single case has been evacuated to Switzerland. The Norwegian Refugee Council is calling for an urgent scale-up of the response, and a treatment trial called TUMAINI began in Bunia on Oct. 23.</p>",
-            "sources": [
-              {
-                "name": "ABC News (Australia)",
-                "url": "https://www.abc.net.au/news/2026-10-28/ebola-latest-10000-cases/107318116"
-              },
-              {
-                "name": "ECDC",
-                "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-27"
-              },
-              {
-                "name": "NRC via ReliefWeb",
-                "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-10000-confirmed-cases-demands-rapid-scale-nrc"
-              }
-            ]
-          },
-          {
-            "headline": "Africa: UN warns sieges in Kordofan and Blue Nile could repeat El Fasher",
-            "body": "<p>Marking a year since El Fasher fell to the Rapid Support Forces, UN officials called for accountability and an immediate ceasefire and urged both the army and the RSF to pull their forces out of cities. The UN’s genocide-prevention adviser warned that sieges in Kordofan and Blue Nile could open the way to new atrocities. Amnesty says fewer than 70,000 people remain in a city that once held more than a million, and 17 of the 19 people it interviewed had been detained.</p>",
-            "sources": [
-              {
-                "name": "SudaNews (Darfur24)",
-                "url": "https://sudanews.sd/en/story/27010"
-              },
-              {
-                "name": "Dabanga",
-                "url": "https://www.dabangasudan.org/en/all-news/article/atrocities-persist-in-el-fasher-one-year-after-rsf-takeover"
-              },
-              {
-                "name": "Amnesty International",
-                "url": "https://www.amnesty.org/en/latest/news/2026/10/sudan-el-fasher-civilians-suffer-unlawful-killings-detention-and-torture-one-year-after-citys-capture-by-the-rsf-new-testimony/"
-              }
-            ]
-          },
-          {
-            "headline": "Asia: Overnight count puts Netanyahu’s bloc at 54, short of a majority",
-            "body": "<p>With about 71 percent of votes counted by Wednesday morning in Israel, Netanyahu’s bloc has 54 of 120 seats, the Eisenkot-led opposition 47, and Arab-led parties 19. Likud leads with 27 seats, ahead of Eisenkot’s Yashar at about 21, and turnout was 77.7 percent. Eisenkot has left the door open to working with Arab parties under conditions. Soldiers’ ballots are still being counted. President Trump said Netanyahu “did very well” and the race “might be winning or tie.”</p>",
-            "sources": [
-              {
-                "name": "israelielections.com",
-                "url": "https://israelielections.com/2026/results/"
-              },
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/world/live/2026/oct/28/israel-election-results-live-updates-exit-polls-netanyahu-likud-eisenkot-latest-news"
-              },
-              {
-                "name": "AP News",
-                "url": "https://apnews.com/article/israel-elections-netanyahu-eisenkot-arab-coalition-results-d4680e90210c9a8611853fda9d0deb61"
-              }
-            ]
-          },
-          {
-            "headline": "Asia: Gulf states draft a peace deal as Houthis claim a refinery strike",
-            "body": "<p>The Guardian reports Gulf states are building a multipart deal: Iran would reopen the Strait of Hormuz within four days of sanctions being lifted, and the Houthis would withdraw. The U.S. and Europe also want UN inspectors readmitted to Iran. Iran had earlier demanded seven days. Meanwhile the Houthis say they hit Saudi Arabia’s Ras Tanura refinery, causing a fire, with a ballistic missile, which Riyadh has not confirmed, and the Wall Street Journal reports the U.S. told Gulf allies to prepare for a “short, intense” campaign against Iran after the midterms.</p>",
-            "sources": [
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/world/2026/oct/28/gulf-states-multipart-peace-deal-avert-renewal-us-iran-war"
-              },
-              {
-                "name": "CGTN (Reuters)",
-                "url": "https://news.cgtn.com/news/2026-10-28/Saudi-Houthi-attacks-continue-as-both-sides-report-strikes-1RBsjILgc8M/p.html"
-              },
-              {
-                "name": "Anadolu",
-                "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-28-2026/4103303"
-              }
-            ]
-          },
-          {
-            "headline": "Asia: Cyclone Arnab kills three in Andhra Pradesh after overnight landfall",
-            "body": "<p>Arnab crossed the Andhra Pradesh and Yanam coast between 2 and 8 a.m. local time Wednesday and weakened to a severe cyclonic storm. Three people died, one under a falling tree in Bhimavaram and two from downed live wires. About 57,000 people are in relief camps in Andhra Pradesh and 30,000 were evacuated in Odisha, with crops on roughly 70,900 hectares damaged.</p>",
-            "sources": [
-              {
-                "name": "The New Indian Express",
-                "url": "https://www.newindianexpress.com/india/2026/Oct/28/cyclone-arnab-kills-three-over-87000-evacuated-in-odisha-andhra-pradesh-as-heavy-rain-looms"
-              },
-              {
-                "name": "ThePrint",
-                "url": "https://theprint.in/india/cyclone-arnab-andhra-pradesh-bears-the-brunt-as-3-dead-31-houses-damaged-57000-evacuated/3083798/"
-              },
-              {
-                "name": "Hindustan Times",
-                "url": "https://www.hindustantimes.com/india-news/cyclone-arnab-naidu-writes-to-shah-says-no-loss-of-life-reports-crop-damage-101793175256270.html"
-              }
-            ]
-          },
-          {
-            "headline": "Europe: Overnight, a missile and 88 drones; fire in Kharkiv injures a child",
-            "body": "<p>Russia fired an Iskander ballistic missile and 88 attack drones, 38 of them jet-powered, overnight, Ukraine’s Air Force said; 71 drones were downed and eight sites were hit. A large fire broke out in Kharkiv’s Osnovianskyi district, injuring five people, among them a four-year-old. Across Ukraine, Russian attacks killed two people and injured 17 over the past day.</p>",
-            "sources": [
-              {
-                "name": "Ukrainska Pravda",
-                "url": "https://www.pravda.com.ua/eng/news/2026/10/28/8060025/"
-              },
-              {
-                "name": "Kyiv Independent",
-                "url": "https://kyivindependent.com/ceasefire-in-oleshky-enters-30th-hour-as-russian-strikes-kill-2-injure-17-elsewhere-in-ukraine-over-past-day/"
-              }
-            ]
-          },
-          {
-            "headline": "Europe: Oleshky truce passes 30 hours “without a single incident”",
-            "body": "<p>Ukraine’s human rights commissioner Dmytro Lubinets says the first 30 hours of the Oleshky ceasefire passed with no incidents. Russia’s rights commissioner Tatyana Lantratova says it runs until 10:59 p.m. Moscow time on Nov. 1. Oleshky, across the Dnipro from Kherson, is under Russian occupation; the truce is meant to let civilians leave and supplies get in once roads are de-mined.</p>",
-            "sources": [
-              {
-                "name": "Kyiv Independent",
-                "url": "https://kyivindependent.com/ceasefire-in-oleshky-enters-30th-hour-as-russian-strikes-kill-2-injure-17-elsewhere-in-ukraine-over-past-day/"
-              },
-              {
-                "name": "Anadolu",
-                "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-28-2026/4103303"
-              }
-            ]
-          },
-          {
-            "headline": "Europe: Trump hopes to meet Putin and Zelenskyy; France braces for protests",
-            "body": "<p>Back from Texas overnight, President Trump said he hopes to meet Putin and Zelenskyy soon and that “a lot of progress” has been made; Putin has said Russia is ready to resume U.S.-mediated talks next month. In France, a Ligue 1 match in Lyon was moved because of nationwide protests planned for Saturday over living costs and school conditions. Turkey says it will load fuel at its first nuclear plant, Akkuyu, within weeks.</p>",
-            "sources": [
-              {
-                "name": "CNBC",
-                "url": "https://www.cnbc.com/2026/10/28/trump-bolsonaro-us-brazil-election.html"
-              },
-              {
-                "name": "Anadolu",
-                "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-28-2026/4103303"
-              }
-            ]
-          },
-          {
-            "headline": "North America: Trump ends Biden’s methane rule at a Lubbock rally",
-            "body": "<p>At Tuesday night’s rally in Lubbock, Texas, the President announced he is ending the Biden-era methane rule for oil and gas, claiming 45 billion dollars in savings and 210 million more barrels of oil. The rule had been projected to prevent 58 million tons of methane emissions by 2038. Environmental Defense Fund’s Fred Krupp called the repeal a “free pass” for polluters. Supporters say it will lower energy costs as fuel prices stay high during the Iran war.</p>",
-            "sources": [
-              {
-                "name": "NPR (AP)",
-                "url": "https://www.npr.org/2026/10/28/g-s1-150299/trump-methane-restrictions"
-              }
-            ]
-          },
-          {
-            "headline": "North America: On the tarmac, Trump welcomes Flávio Bolsonaro and eyes Xi talks",
-            "body": "<p>Returning to Joint Base Andrews overnight, the President said he would “approve” of Brazil’s defeated candidate Flávio Bolsonaro coming to the U.S., calling Brazil’s election “very strange.” He said a nuclear-disarmament meeting with China’s Xi Jinping is scheduled and that he will attend the ASEAN summit in Manila in November. The midterm elections are Tuesday, Nov. 3.</p>",
-            "sources": [
-              {
-                "name": "CNBC",
-                "url": "https://www.cnbc.com/2026/10/28/trump-bolsonaro-us-brazil-election.html"
-              }
-            ]
-          },
-          {
-            "headline": "North America: WSJ: Gulf allies told to expect strikes on Iran after the vote",
-            "body": "<p>The Wall Street Journal reports the U.S. has told several Gulf countries to prepare for a “short, intense military campaign” against Iran after the Nov. 3 midterms. A Patriot battery is moving from Texas to the region, troops have been pulled from exposed bases, and bombers are being readied.</p>",
-            "sources": [
-              {
-                "name": "Anadolu (citing WSJ)",
-                "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-28-2026/4103303"
-              },
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/world/2026/oct/28/gulf-states-multipart-peace-deal-avert-renewal-us-iran-war"
-              }
-            ]
-          },
-          {
-            "headline": "South America: Flávio Bolsonaro lands in Miami despite a court travel ban",
-            "body": "<p>Brazil’s defeated presidential candidate arrived in Miami on Tuesday, met by his brother Eduardo, O Globo reports, despite a judicial ban on travel. President Trump said overnight he would approve of the visit. Brazil’s Federal Police have canceled his passports.</p>",
-            "sources": [
-              {
-                "name": "Anadolu",
-                "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-28-2026/4103303"
-              },
-              {
-                "name": "CNBC",
-                "url": "https://www.cnbc.com/2026/10/28/trump-bolsonaro-us-brazil-election.html"
-              }
-            ]
-          },
-          {
-            "headline": "South America: Delcy Rodríguez retraces Machado’s route: “Let no one interfere”",
-            "body": "<p>Venezuela’s acting president toured Aragua and other states along the road María Corina Machado traveled on her return, warning “radical sectors” not to meddle with the country’s “stability.” She promised relief “soon” from worsening blackouts, citing 7,400 megawatts to be added with General Electric and Argentina’s Impsa. She called Machado’s trip a “show.”</p>",
-            "sources": [
-              {
-                "name": "Infobae",
-                "url": "https://www.infobae.com/venezuela/2026/10/28/delcy-rodriguez-advirtio-a-la-oposicion-que-busca-un-cambio-de-regimen-en-venezuela-que-nadie-se-entrometa/"
-              }
-            ]
-          },
-          {
-            "headline": "South America: U.S. soldiers train in Colombia through Nov. 11",
-            "body": "<p>More than 300 U.S. troops are at Tolemaida, Colombia’s largest base, for the Vanguardia del Sur exercise on counternarcotics, illegal mining, drones and medical evacuation. Critics in Congress say lawmakers must authorize it; the government says training missions don’t need approval.</p>",
-            "sources": [
-              {
-                "name": "El País",
-                "url": "https://elpais.com/america-colombia/2026-10-27/mas-de-300-militares-estadounidenses-llegan-a-colombia-para-un-entrenamiento-contra-el-narcotrafico.html"
-              }
-            ]
-          },
-          {
-            "headline": "Oceania: Australia’s inflation jumps to 4.3 percent, driven by fuel",
-            "body": "<p>Headline inflation rose to 4.3 percent in September, and Treasurer Jim Chalmers blamed the Middle East war and fuel prices. The Reserve Bank’s chief economist says he sees no recession ahead. The Star casino group was also fined 260 million dollars.</p>",
-            "sources": [
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/australia-news/live/2026/oct/28/inflation-abs-labor-anthony-albanese-parliament-greens-david-shoebridge-one-nation-ntwnfb"
-              }
-            ]
-          },
-          {
-            "headline": "Oceania: Bomb threat at Parliament House as MPs’ safety stays in focus",
-            "body": "<p>Federal police searched the Senate wing after a bomb threat shortly before lunch and found nothing. Police told a hearing there were nearly 800 threats against MPs in six months, and Senator Fatima Payman apologized to Helen Haines for remarks about the attack that cost the MP both legs.</p>",
-            "sources": [
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/australia-news/live/2026/oct/28/inflation-abs-labor-anthony-albanese-parliament-greens-david-shoebridge-one-nation-ntwnfb"
-              },
-              {
-                "name": "The Sydney Morning Herald",
-                "url": "https://www.smh.com.au/national/australia-news-live-nearly-800-threats-against-mps-in-six-months-afp-says-as-labor-bolsters-safety-after-haines-attack-israelis-head-to-polls-for-first-election-since-october-7-attacks-20261028-p6195p.html"
-              }
-            ]
-          },
-          {
-            "headline": "Oceania: Marles meets Hegseth; Rocket Lab flies from New Zealand",
-            "body": "<p>Defence Minister Richard Marles met U.S. Defense Secretary Pete Hegseth at the ASEAN defence ministers’ meeting on the sidelines of the regional talks. From New Zealand, Rocket Lab’s 98th Electron put three HawkEye 360 satellites into orbit.</p>",
-            "sources": [
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/australia-news/live/2026/oct/28/inflation-abs-labor-anthony-albanese-parliament-greens-david-shoebridge-one-nation-ntwnfb"
-              },
-              {
-                "name": "BroadcastPro ME",
-                "url": "https://www.broadcastprome.com/news/satellite/rocket-lab-launches-hawkeye-360-satellites-on-98th-electron-mission/"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-world.jpg",
-          "alt": "Vatican City: Pope Leo back in St. Peter’s Square for the audience",
-          "credit": "Vatican News",
-          "sourceUrl": "https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-xiv-general-audience-gaudium-spes-culture-faith.html"
-        }
-      },
-      {
-        "id": "promises",
-        "title": "MAGA / MAHA promises kept",
-        "headline": "Methane rule ended; Oleshky holds; Iran strikes weighed.",
-        "stories": [
-          {
-            "headline": "Lower costs and energy dominance: the methane rule ends",
-            "body": "<p><b>Promise:</b> cut regulations and unleash American energy. <b>Action:</b> the President announced the end of the Biden methane rule for oil and gas wells, in a Lubbock rally speech. <b>Impact:</b> the President claims 45 billion dollars in savings and 210 million more barrels; the rule had been projected to prevent 58 million tons of methane by 2038. Supporters see cheaper energy, and critics like EDF call it a “free pass” for polluters.</p>",
-            "sources": [
-              {
-                "name": "NPR (AP)",
-                "url": "https://www.npr.org/2026/10/28/g-s1-150299/trump-methane-restrictions"
-              }
-            ]
-          },
-          {
-            "headline": "Ending the Ukraine war: Oleshky truce, day two",
-            "body": "<p><b>Promise:</b> end the war. <b>Action:</b> the First Lady’s local ceasefire in Oleshky passed 30 hours without an incident, and the President says he hopes to meet Putin and Zelenskyy soon. <b>Impact:</b> a real, if small, humanitarian opening; skeptics note a missile and 88 drones hit elsewhere in Ukraine the same night.</p>",
-            "sources": [
-              {
-                "name": "Kyiv Independent",
-                "url": "https://kyivindependent.com/ceasefire-in-oleshky-enters-30th-hour-as-russian-strikes-kill-2-injure-17-elsewhere-in-ukraine-over-past-day/"
-              },
-              {
-                "name": "CNBC",
-                "url": "https://www.cnbc.com/2026/10/28/trump-bolsonaro-us-brazil-election.html"
-              }
-            ]
-          },
-          {
-            "headline": "Peace through strength: Iran strikes after the midterms?",
-            "body": "<p><b>Promise:</b> stop Iran’s nuclear program. <b>Action:</b> per the Wall Street Journal, Gulf allies have been told to expect a “short, intense” campaign after Nov. 3, while Gulf states race to finish a peace deal that would reopen Hormuz. <b>Impact:</b> supporters say pressure is pushing Iran toward terms; critics warn of a wider war and higher fuel prices.</p>",
-            "sources": [
-              {
-                "name": "Anadolu (citing WSJ)",
-                "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-28-2026/4103303"
-              },
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/world/2026/oct/28/gulf-states-multipart-peace-deal-avert-renewal-us-iran-war"
-              }
-            ]
-          },
-          {
-            "headline": "MAHA and recovery: Kennedy in Detroit for the STREETS program",
-            "body": "<p><b>Promise:</b> treat homelessness and addiction as problems to heal, not manage. <b>Action:</b> Secretary Kennedy visited Detroit, one of eight STREETS communities, each getting 3 million dollars a year for four years for street-based treatment, recovery and housing; Miami-Dade County is another. <b>Impact:</b> the Michigan Advance notes he promoted faith-based recovery after controversy over earlier remarks about Arab Americans. Results will be measured in people housed and sober, not announcements.</p>",
-            "sources": [
-              {
-                "name": "HHS",
-                "url": "https://www.hhs.gov/press-room/secretary-kennedy-announces-96-million-streets-program-homelessness-addiction.html"
-              },
-              {
-                "name": "Michigan Advance",
-                "url": "https://michiganadvance.com/2026/10/27/following-ant-arab-remarks-rfk-jr-promotes-faith-based-recovery-program-at-detroit-visit/"
-              },
-              {
-                "name": "Detroit Free Press",
-                "url": "https://www.freep.com/story/news/health/2026/10/27/robert-f-kennedy-jr-touts-new-streets-program/92450068007/"
-              }
-            ]
-          },
-          {
-            "headline": "MAHA: the breast cancer screening push, one day on",
-            "body": "<p><b>Promise:</b> prevention and early detection. <b>Action:</b> HHS’s new effort spreads proven screening and follow-up practices through more than 40 health systems and adds breast-density education. <b>Impact:</b> hospital groups welcomed it; the number to watch is how quickly women get follow-up after an abnormal mammogram.</p>",
-            "sources": [
-              {
-                "name": "HHS",
-                "url": "https://www.hhs.gov/press-room/hhs-strengthens-breast-cancer-screening-early-detection.html"
-              },
-              {
-                "name": "American Hospital Association",
-                "url": "https://www.aha.org/news/headline/2026-10-27-hhs-launches-effort-improve-breast-cancer-screening-early-detection"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-promises.jpg",
-          "alt": "Lower costs and energy dominance: the methane rule ends",
-          "credit": "NPR (AP)",
-          "sourceUrl": "https://www.npr.org/2026/10/28/g-s1-150299/trump-methane-restrictions"
-        }
-      },
-      {
-        "id": "musk",
-        "title": "Musk world",
-        "headline": "Robotaxi fleet tops 1,000; Musk promises Miami beaches.",
-        "stories": [
-          {
-            "headline": "Tesla: closed at $407.46, then the Robotaxi fleet passed 1,000 in Texas",
-            "body": "<p>Tesla rose 4 percent Tuesday to 407.46 dollars and traded near 408 overnight. Benzinga reports 1,051 Robotaxis in Austin, with Cybercabs (544) now outnumbering Model Ys (507). After Governor DeSantis asked for Miami and Tampa service to include the beaches, Musk replied, “Coming soon.” Tesla’s Miami zone is 31 square miles, against Waymo’s 60.</p>",
-            "sources": [
-              {
-                "name": "Benzinga",
-                "url": "https://www.benzinga.com/markets/tech/26/10/62643287/elon-musk-says-tesla-robotaxi-expansion-to-miami-tampa-beaches-is-coming-soon-after-ron-desantis-call-for-expansion"
-              },
-              {
-                "name": "exa.ai market data",
-                "url": "https://exa.ai/library/markets/stock/TSLA?date=2026-10-27&view=daily"
-              }
-            ]
-          },
-          {
-            "headline": "Tesla: hiring in Vietnam; a Semi fire shuts a California freeway",
-            "body": "<p>Tesla is “officially coming to Vietnam,” a recruiter posted, listing five management jobs weeks after registering a local subsidiary of about 3 million dollars, in a market where VinFast holds about 36 percent of car sales. Less happily, a Tesla Semi fire shut Interstate 880 in Hayward, California. BlackRock’s stake has slipped below 5 percent through dilution.</p>",
-            "sources": [
-              {
-                "name": "EV (eletric-vehicles.com)",
-                "url": "https://eletric-vehicles.com/tesla/tesla-starts-hiring-in-vietnam-weeks-after-registering-subsidiary/"
-              }
-            ]
-          },
-          {
-            "headline": "SpaceX: SPCX up 1.1 percent to $148.58",
-            "body": "<p>SpaceX shares closed Tuesday at 148.58 dollars, up 1.14 percent. Investors are weighing the 40-billion-dollar AI-chip financing for its AI unit, the former xAI, and Bloomberg’s report that the committees studying a Tesla merger are stacked with Musk allies. Starship Flight 15 is targeted for Nov. 8.</p>",
-            "sources": [
-              {
-                "name": "exa.ai market data",
-                "url": "https://exa.ai/library/markets/stock/SPCX?date=2026-10-27&view=daily"
-              },
-              {
-                "name": "CNBC",
-                "url": "https://www.cnbc.com/2026/10/26/spacex-closes-40-billion-debt-deal-for-ai-chips-elon-musk-.html"
-              },
-              {
-                "name": "Bloomberg Law",
-                "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-and-tesla-turn-to-boards-cozy-with-musk-to-mull-a-merger"
-              }
-            ]
-          },
-          {
-            "headline": "Starlink: next launch Friday morning from California",
-            "body": "<p>The next Falcon 9 Starlink mission, Group 15-18, is set for early Friday, Oct. 30, from Vandenberg. No SpaceX launch is scheduled today.</p>",
-            "sources": [
-              {
-                "name": "SpaceX",
-                "url": "https://www.spacex.com/launches/mission/?missionId=sl-10-28"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-musk.jpg",
-          "alt": "Tesla: closed at $407.46, then the Robotaxi fleet passed 1,000 in Texas",
-          "credit": "exa.ai market data",
-          "sourceUrl": "https://exa.ai/library/markets/stock/TSLA?date=2026-10-27&view=daily"
-        }
-      },
-      {
-        "id": "space",
-        "title": "Space",
-        "headline": "Electron’s 98th flight; Starship Flight 15 eyes Nov. 8.",
-        "stories": [
-          {
-            "headline": "Rocket Lab’s 98th Electron puts three HawkEye 360 satellites in orbit",
-            "body": "<p>Rocket Lab launched “We’re Not Hawking Around” from New Zealand, placing three radio-signal-tracking satellites in a 520-kilometer orbit. It was Rocket Lab’s 19th launch of 2026, with the 100th Electron flight now in sight.</p>",
-            "sources": [
-              {
-                "name": "BroadcastPro ME",
-                "url": "https://www.broadcastprome.com/news/satellite/rocket-lab-launches-hawkeye-360-satellites-on-98th-electron-mission/"
-              }
-            ]
-          },
-          {
-            "headline": "Starship Flight 15 targets Nov. 8 with two catches planned",
-            "body": "<p>SpaceX aims to catch both the Super Heavy booster and the ship on Flight 15. A ship catch would be a first and is central to making Starship fully reusable, which NASA’s 2028 lunar landing plans depend on.</p>",
-            "sources": [
-              {
-                "name": "NASASpaceflight",
-                "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/"
-              }
-            ]
-          },
-          {
-            "headline": "China’s Guowang network keeps growing",
-            "body": "<p>Saturday’s Long March 8A from Hainan added nine satellites to Guowang, China’s state broadband answer to Starlink; it was the 674th Long March flight. Next on the U.S. side: Starlink 15-18 from Vandenberg early Friday.</p>",
-            "sources": [
-              {
-                "name": "Xinhua",
-                "url": "https://english.news.cn/20261025/7af8535c5bb6453196459c08ec6c8f10/c.html"
-              },
-              {
-                "name": "SpaceX",
-                "url": "https://www.spacex.com/launches/mission/?missionId=sl-10-28"
-              },
-              {
-                "name": "Next Spaceflight",
-                "url": "https://www.nextspaceflight.com/launches/details/8437/"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-space.jpg",
-          "alt": "Rocket Lab’s 98th Electron puts three HawkEye 360 satellites in orbit",
-          "credit": "BroadcastPro ME",
-          "sourceUrl": "https://www.broadcastprome.com/news/satellite/rocket-lab-launches-hawkeye-360-satellites-on-98th-electron-mission/"
-        }
-      },
-      {
-        "id": "nasa",
-        "title": "NASA",
-        "headline": "Solar-array spacewalk Thursday; SLS core stage stacks.",
-        "stories": [
-          {
-            "headline": "Thursday’s spacewalk: Menon and Kutryk to install a new solar array",
-            "body": "<p>NASA’s Anil Menon and Canada’s Joshua Kutryk step outside Thursday at 8 a.m. Eastern, with NASA+ coverage from 6:30, to install a roll-out solar array on the station’s port truss. Jessica Watkins and Luke Delaney will assist from inside. The crew also packed a failed robot-arm wrist joint to ride home on a Dragon in November.</p>",
-            "sources": [
-              {
-                "name": "NASA",
-                "url": "https://www.nasa.gov/blogs/spacestation/2026/10/27/spacewalk-preps-robotics-jobs-and-science-duties-fill-tuesday-schedule/"
-              }
-            ]
-          },
-          {
-            "headline": "Artemis III: SLS core stage joins the boosters this week",
-            "body": "<p>NASA said its core stage would be stacked between the twin boosters this week in the Vehicle Assembly Building. A shortened “stubby” stack will do fueling tests to fix past hydrogen leaks, and a stretched Centaur V is the chosen future upper stage. Artemis III, set for no earlier than summer 2027, will test docking with both Blue Origin’s and SpaceX’s landers in Earth orbit, and Axiom is developing a lighter “sortie” suit for two-hour moonwalks, with two paths kept open for a 2028 landing.</p>",
-            "sources": [
-              {
-                "name": "NASASpaceflight",
-                "url": "https://www.nasaspaceflight.com/2026/10/nasa-artemis-sls-sortie-suit-dual-paths/"
-              },
-              {
-                "name": "NASA",
-                "url": "https://www.nasa.gov/blogs/missions/2026/10/23/nasa-shares-artemis-acceleration-plans-for-moon-missions/"
-              }
-            ]
-          },
-          {
-            "headline": "UVEX approved; Mars-simulation crew comes out Saturday",
-            "body": "<p>NASA confirmed the 590-million-dollar UVEX telescope, which will make the first deep ultraviolet maps of the whole sky, for launch by January 2031. On Halloween, the four CHAPEA volunteers leave their 3D-printed Mars habitat in Houston after 378 days.</p>",
-            "sources": [
-              {
-                "name": "NASA Science",
-                "url": "https://science.nasa.gov/blogs/uvex/2026/10/27/nasas-uvex-space-telescope-successfully-passes-key-milestone/"
-              },
-              {
-                "name": "NASA",
-                "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-crew-completion-of-yearlong-mars-simulation/"
-              }
-            ]
-          },
-          {
-            "headline": "Swift’s mission ends after almost 22 years",
-            "body": "<p>After a failed robotic rescue, the Swift observatory, built for two years, will reenter in the coming weeks after catching more than 2,000 gamma-ray bursts and feeding about 7,000 papers.</p>",
-            "sources": [
-              {
-                "name": "Space.com",
-                "url": "https://www.space.com/space-exploration/missions/nasa-ends-swift-space-telescope-mission-after-failed-rescue-attempt"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-nasa.jpg",
-          "alt": "Thursday’s spacewalk: Menon and Kutryk to install a new solar array",
-          "credit": "NASA",
-          "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/10/27/spacewalk-preps-robotics-jobs-and-science-duties-fill-tuesday-schedule/"
-        }
-      },
-      {
-        "id": "catholic",
-        "title": "Catholic",
-        "headline": "Pope on faith and culture; Africa passes Europe.",
-        "stories": [
-          {
-            "headline": "Miami: Jericho 2026 continues in Little Haiti",
-            "body": "<p>The week of renewal Archbishop Wenski opened on his 76th birthday at Notre Dame d’Haïti continues in Little Haiti. In Creole he preached that dignity comes from God, “not TPS or a green card,” and named pride, indifference and fear as walls to be torn down by prayer and the Word. Miami-Dade County, meanwhile, is one of eight communities receiving federal STREETS money for homeless outreach and recovery.</p>",
-            "sources": [
-              {
-                "name": "Archdiocese of Miami",
-                "url": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_archdiocese-of-miami-archbishop-wenski-calls-for-faith-and-dignity-at-jericho-2026"
-              },
-              {
-                "name": "HHS",
-                "url": "https://www.hhs.gov/press-room/secretary-kennedy-announces-96-million-streets-program-homelessness-addiction.html"
-              }
-            ]
-          },
-          {
-            "headline": "Miami: The archbishop stands firm on school vaccine rules",
-            "body": "<p>Archbishop Wenski continues to resist Attorney General James Uthmeier’s pressure over religious exemptions in Catholic schools, calling it “bullying” and defending vaccination as serving the common good.</p>",
-            "sources": [
-              {
-                "name": "WUSF",
-                "url": "https://www.wusf.org/health-news-florida/2026-10-19/miami-archbishop-hits-back-ag-uthmeier-over-catholic-schools-vaccine-rules"
-              }
-            ]
-          },
-          {
-            "headline": "Rome: The Pope says faith must become culture",
-            "body": "<p>At this morning’s audience, Pope Leo quoted Saint John Paul II, saying Christians must pair their faith with patient study and that the Church draws what is good, beautiful and true from every culture.</p>",
-            "sources": [
-              {
-                "name": "Holy See Press Office",
-                "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/10/28/261028a.html"
-              },
-              {
-                "name": "Vatican News",
-                "url": "https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-xiv-general-audience-gaudium-spes-culture-faith.html"
-              }
-            ]
-          },
-          {
-            "headline": "Africa: The continent now has more Catholics than Europe",
-            "body": "<p>New Fides figures put Africa’s Catholics at 288.3 million against Europe’s 287.2 million. Africa added 7.58 million Catholics and 1,676 priests, and was the only continent where seminarians increased, by 786, as the world total fell by 2,891. Bishops including Archbishop Ignatius Kaigama of Abuja and Bishop Joseph Kacou Aka of Yamoussoukro are calling for transparent budgets, audits and local giving to sustain that growth.</p>",
-            "sources": [
-              {
-                "name": "ACI Africa",
-                "url": "https://www.aciafrica.org/news/24953/african-catholic-bishops-urge-local-support-financial-accountability-to-sustain-churchs-growth"
-              }
-            ]
-          },
-          {
-            "headline": "Asia: Tagbilaran’s new bishop: “Let Bohol welcome the world” without losing itself",
-            "body": "<p>At his installation, Bishop Crispin Varquez urged tourism that protects Bohol’s environment, workers and heritage, and told his people, “Allow me to love you.” <b>Who he is:</b> a Tagbilaran native, bishop of Borongan for 19 years through Typhoon Yolanda, now the diocese’s eighth bishop, with the motto “Humility and Simplicity.” Cardinal Jose Advincula preached, and about 50 bishops attended.</p>",
-            "sources": [
-              {
-                "name": "CBCP News",
-                "url": "https://cbcpnews.net/cbcpnews/new-tagbilaran-bishop-urges-growth-that-protects-environment-culture/"
-              },
-              {
-                "name": "Daily Tribune",
-                "url": "https://tribune.net.ph/2026/10/27/bishop-crispin-varquez-installed-as-new-tagbilaran-bishop"
-              }
-            ]
-          },
-          {
-            "headline": "Europe: Sicily buries Cardinal Paolo Romeo today",
-            "body": "<p><b>Who he was:</b> a priest of Acireale who became a Vatican diplomat, nuncio in Haiti, Colombia, Canada and Italy, then archbishop of Palermo from 2006 to 2015; Benedict XVI made him a cardinal in 2010. He died Sunday at 88.</p>",
-            "sources": [
-              {
-                "name": "Vatican News",
-                "url": "https://www.vaticannews.va/en/pope/news/2026-10/pope-leo-xiv-cardinal-archbishop-emeritus-palermo-telegram-death.html"
-              }
-            ]
-          },
-          {
-            "headline": "Latin America: The Pope will meet abuse survivors on his trip",
-            "body": "<p>The Nov. 6–17 visit to Uruguay, Argentina and Peru now includes a meeting with survivors, as Montevideo, Luján, Chiclayo and Cuzco prepare.</p>",
-            "sources": [
-              {
-                "name": "The Washington Post (AP)",
-                "url": "https://www.washingtonpost.com/world/2026/10/27/vatican-pope-abuse-trip/69daec20-d220-11f1-9931-2a41b76fc976_story.html"
-              }
-            ]
-          },
-          {
-            "headline": "Appointments this week: Madagascar, Joliet, Italy and Greece",
-            "body": "<p>Archbishop Jean Nicolas Rakotojaona now leads Fianarantsoa, Madagascar; born in 1973 with a theology doctorate from Fribourg, he was coadjutor until Sunday. Bishop Brendan Cahill, until now bishop of Victoria, Texas, is installed in Joliet on Nov. 11. Thursday, Giorgio Ferretti takes possession of Lucera-Troia in Italy; Saturday, Georgios Altouvas is installed at Syros in Greece, and Michele Di Tolve, a Milan priest, at Chioggia.</p>",
-            "sources": [
-              {
-                "name": "ACI Africa",
-                "url": "https://www.aciafrica.org/news/24921/pope-leo-xiv-accepts-retirement-of-catholic-archbishop-in-madagascar-names-successor"
-              },
-              {
-                "name": "The Herald-News",
-                "url": "https://www.shawlocal.com/the-herald-news/2026/10/26/cardinal-cupich-will-join-mass-to-install-bishop-cahill-as-next-bishop-of-joliet-diocese/"
-              },
-              {
-                "name": "Catholic-Hierarchy",
-                "url": "https://catholic-hierarchy.org/events/b2026e.html"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-catholic.jpg",
-          "alt": "Miami: Jericho 2026 continues in Little Haiti",
-          "credit": "WUSF",
-          "sourceUrl": "https://www.wusf.org/health-news-florida/2026-10-19/miami-archbishop-hits-back-ag-uthmeier-over-catholic-schools-vaccine-rules"
-        }
-      },
-      {
-        "id": "signs",
-        "title": "Signs of the times",
-        "headline": "Countdown Oct. 27; Medjugorje Oct. 25; Africa’s Church rising.",
-        "stories": [
-          {
-            "headline": "Countdown to the Kingdom: latest post Oct. 27, on the Divine Will",
-            "body": "<p>Checked this morning, the newest post is Tuesday, Oct. 27: “How to Offer Your Ordinary Acts in the Divine Will,” in which Deacon Mike McKeown draws on Servant of God Luisa Piccarreta: before ordinary tasks, say interiorly, “Jesus wants to do this in me.” Before it: Marija’s Oct. 25 Medjugorje message, two Oct. 23 essays, “The Suicide of the West” and “Defending Your Family,” and Oct. 20 and 21 messages attributed to Pedro Regis in Brazil about “a great war” and “the one who opposes Christ.” The site asks readers to test every message with the Church, which alone judges authenticity.</p>",
-            "sources": [
-              {
-                "name": "Countdown to the Kingdom",
-                "url": "https://www.countdowntothekingdom.com/"
-              },
-              {
-                "name": "Countdown to the Kingdom",
-                "url": "https://www.countdowntothekingdom.com/how-to-offer-your-ordinary-acts-in-the-divine-will/"
-              }
-            ]
-          },
-          {
-            "headline": "Medjugorje, Oct. 25 (latest): “Pray more strongly and more for the peace”",
-            "body": "<p>The latest monthly message, given Oct. 25, 2026, through Marija: “A fire of hatred and wars is spreading in the hearts of people who do not want peace but their own weak interests. That is why, little children, you be prayer and my extended hands of love and peace for all those who are far from my motherly heart. Pray more strongly and more for the peace that God desires to give you but you do not want it. I am with you and I am praying that peace may prevail and reign in every heart.” The next monthly message is due Nov. 25.</p>",
-            "sources": [
-              {
-                "name": "Medjugorje.ws",
-                "url": "https://wap.medjugorje.ws/en/messages/261025m/"
-              },
-              {
-                "name": "Medjugorje.org",
-                "url": "https://www.medjugorje.org/olmmsg.htm"
-              }
-            ]
-          },
-          {
-            "headline": "Reading the night beside the message",
-            "body": "<p>Overnight brought both halves of the message. The fire: 88 drones over Ukraine, a missile on Saudi Arabia’s largest refinery claimed by the Houthis, talk of new strikes on Iran, and a UN warning that Sudan’s sieges could repeat El Fasher. The “extended hands”: 30 calm hours in Oleshky, Ethiopia’s and Eritrea’s leaders in the same city, Gulf states drafting a peace deal, and a Pope back in the square saying faith must become culture. The call is the same: pray more, and be peace where we are.</p>",
-            "sources": [
-              {
-                "name": "Kyiv Independent",
-                "url": "https://kyivindependent.com/ceasefire-in-oleshky-enters-30th-hour-as-russian-strikes-kill-2-injure-17-elsewhere-in-ukraine-over-past-day/"
-              },
-              {
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com/world/2026/oct/28/gulf-states-multipart-peace-deal-avert-renewal-us-iran-war"
-              },
-              {
-                "name": "The Abay Times",
-                "url": "https://abaytimes.com/politics/isaias-arrives-in-moscow-as-putin-schedules-talks-with-abiy"
-              }
-            ]
-          },
-          {
-            "headline": "Missions: Africa’s Church overtakes Europe’s",
-            "body": "<p>Fides counts 288 million Catholics in Africa, now more than in Europe, with Africa the only continent where seminarians increased. For a Church once evangelized by European missionaries, it is a striking reversal. Its bishops say the next test is sustaining that growth honestly, with budgets, audits and local generosity.</p>",
-            "sources": [
-              {
-                "name": "ACI Africa",
-                "url": "https://www.aciafrica.org/news/24953/african-catholic-bishops-urge-local-support-financial-accountability-to-sustain-churchs-growth"
-              }
-            ]
-          },
-          {
-            "headline": "Revival on campus: 35 baptized at Ohio State; UniteUS keeps moving",
-            "body": "<p>Nearly 1,000 people came to Ohio State’s fall kickoff, where 35 were baptized. UniteUS, which began at Auburn in 2023, reported more than 700 decisions for Christ and about 100 baptisms, some in plastic-lined truck beds, at Appalachian State, and held a campus night at South Alabama Tuesday; Belmont in Nashville is next, on Nov. 10. Local churches, not one big organization, are carrying much of this.</p>",
-            "sources": [
-              {
-                "name": "WWJD",
-                "url": "https://wwjd.com/news/ohio-state-fall-kickoff-35-baptisms/"
-              },
-              {
-                "name": "Billy Graham Evangelistic Association",
-                "url": "https://billygraham.org/decision-magazine/articles/spirit-movement-at-appalachian-state-university-worship-rally-includes-100-baptisms-in-plastic-lined-truck-beds"
-              },
-              {
-                "name": "CBN News",
-                "url": "https://cbn.com/news/us/700-students-choose-christ-100-get-baptized-revival-hits-appalachian-state"
-              }
-            ]
-          },
-          {
-            "headline": "Eucharistic: Guatemala’s Cuilapa Host still under study",
-            "body": "<p>In Cuilapa, a consecrated Host that witnesses say stayed intact in water for eight days and developed reddish stains is being examined by a multidisciplinary team. The diocese stresses only the Holy See can authorize veneration; cases like Sokółka in Poland took years of review.</p>",
-            "sources": [
-              {
-                "name": "InfoVaticana",
-                "url": "https://infovaticana.com/en/2026/10/23/new-testimonies-about-the-possible-eucharistic-manifestation-in-guatemala-three-months-after-the-event/"
-              }
-            ]
-          },
-          {
-            "headline": "Digital money, soberly: the digital euro pilot signs up merchants",
-            "body": "<p>The European Central Bank’s deadline for merchants to apply for its digital euro pilot closed Oct. 27. The 12-month pilot is planned from late 2027, while lawmakers still argue over offline payments, anti-money-laundering rules and fees. In Britain, the national ID card is scrapped but the government digital wallet goes on. These are real systems worth watching closely, with privacy the key question, not cause for panic.</p>",
-            "sources": [
-              {
-                "name": "ECB",
-                "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html"
-              },
-              {
-                "name": "Block Briefing",
-                "url": "https://blockbriefing.net/ecb-digital-euro-pilot-merchant-application-deadline-october-27/"
-              },
-              {
-                "name": "The Register",
-                "url": "https://www.theregister.com/public-sector/2026/10/20/whitehall-shuts-the-front-door-on-digital-id-but-leaves-the-back-open/5304100"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-signs.jpg",
-          "alt": "Countdown to the Kingdom: latest post Oct. 27, on the Divine Will",
-          "credit": "Countdown to the Kingdom",
-          "sourceUrl": "https://www.countdowntothekingdom.com/"
-        }
-      },
-      {
-        "id": "miami",
-        "title": "Miami",
-        "headline": "Trunk-or-treats tonight; VOUS free Thursday; Crowder Monday.",
-        "stories": [
-          {
-            "headline": "Halloween week: trunk-or-treats tonight through Saturday",
-            "body": "<p>Tonight at 6, Miami-Dade Schools Police holds a free trunk-or-treat at 3300 NW 27th Ave. Thursday from 4 to 8, Hialeah Cares hosts a free party at Miami Dade College Hialeah. Friday and Saturday bring Boo at the Patch at The Berry Farm in Homestead. Saturday afternoon brings Trick-or-Treat on the Mile in Coral Gables, plus Boo in Bloom at Fruit and Spice Park from 10 to 5 and Frost Science’s Spooky Science Monster Mash from 11 to 3.</p>",
-            "sources": [
-              {
-                "name": "CBS Miami",
-                "url": "https://www.cbsnews.com/miami/news/south-florida-halloween-events-2026-miami-dade-broward/"
-              },
-              {
-                "name": "Miami & Miami Beach",
-                "url": "https://www.miamiandbeaches.com/event/boo-in-bloom/42211"
-              },
-              {
-                "name": "Miami & Miami Beach",
-                "url": "https://www.miamiandbeaches.com/event/boo-at-the-patch/43314"
-              },
-              {
-                "name": "Miami Lookout",
-                "url": "https://miamilookout.com/article/halloween-miami-2026-trick-or-treat-parties-by-neighborhood"
-              }
-            ]
-          },
-          {
-            "headline": "Thursday: VOUS Worship’s “Man Alive,” free at Bayfront Park",
-            "body": "<p>VOUS Worship brings “Man Alive” to the FPL Solar Amphitheater on Thursday, Oct. 29. Doors open at 6, music runs 7 to 10, and admission is free.</p>",
-            "sources": [
-              {
-                "name": "Bayfront Park",
-                "url": "https://www.bayfrontparkmiami.com/events/man-alive"
-              }
-            ]
-          },
-          {
-            "headline": "Next week and beyond: Crowder, Miles Minnick, Gilberto Daza, Jekalyn Carr",
-            "body": "<p>Crowder and Rend Collective play First Baptist Fort Lauderdale on Monday, Nov. 2. Miles Minnick’s Christlike University Tour stops in Miami Nov. 5. Gilberto Daza’s “Buenas Noticias” tour reaches Hialeah Nov. 14, and Jekalyn Carr and Anthony Brown play the Miramar Cultural Center Nov. 20 at 8.</p>",
-            "sources": [
-              {
-                "name": "First Baptist Fort Lauderdale",
-                "url": "https://www.firstbaptistftl.com/events/2026/11/2/crowder-live"
-              },
-              {
-                "name": "TicketSource",
-                "url": "https://www.ticketsource.com/the-sound-system/miles-minnick-christlike-university-tour-miami/e-pmbqjk"
-              },
-              {
-                "name": "Miramar Cultural Center",
-                "url": "https://www.miramarculturalcenter.org/Events-directory/MCC-Presents-Jekalyn-Carr-and-Anthony-Brown"
-              }
-            ]
-          }
-        ],
-        "carried": true,
-        "image": {
-          "src": "images/2026-10-28-morning-miami.jpg",
-          "alt": "Halloween week: trunk-or-treats tonight through Saturday",
-          "credit": "CBS Miami",
-          "sourceUrl": "https://www.cbsnews.com/miami/news/south-florida-halloween-events-2026-miami-dade-broward/"
-        }
-      },
-      {
-        "id": "pick-me-up",
-        "title": "Pick-me-up",
-        "headline": "Heat at Atlanta tonight; Eva Mendes joins Starfighter.",
-        "stories": [
-          {
-            "headline": "Heat at Atlanta tonight at 7, chasing a first win",
-            "body": "<p>The 0–4 Heat visit the 2–2 Hawks at State Farm Arena. Atlanta is a 3.5-point favorite and is without Mouhamed Gueye (foot), with Veesaar out for the season. Giannis Antetokounmpo is coming off his first Heat triple-double, 29 points, 15 rebounds and 11 assists, in the 113–109 loss to Dallas. Indiana visits Kaseya Center Friday at 8.</p>",
-            "sources": [
-              {
-                "name": "NBA.com",
-                "url": "https://www.nba.com/game/mia-vs-atl-0022600132"
-              },
-              {
-                "name": "CBS Sports",
-                "url": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-winless-heat-seek-first-win-against-hawks/"
-              },
-              {
-                "name": "NBA.com",
-                "url": "https://www.nba.com/game/dal-vs-mia-0022600122"
-              }
-            ]
-          },
-          {
-            "headline": "Star Wars: Eva Mendes reportedly joins Ryan Gosling in Starfighter",
-            "body": "<p>Eva Mendes is expected to play Belle, a glamorous cantina owner, in Star Wars: Starfighter, opposite her husband Ryan Gosling, ComicBook.com reports; Lucasfilm has not confirmed it. Gosling plays Kade Auberon in Shawn Levy’s film, which opens May 28, 2027.</p>",
-            "sources": [
-              {
-                "name": "ComicBook.com",
-                "url": "https://comicbook.com/starwars/news/ryan-goslings-new-star-wars-movie-will-reunite-him-with-wife-eva-mendes-we-know-who-shes-playing/"
-              }
-            ]
-          },
-          {
-            "headline": "Star Wars: Episode X reportedly built around two new leads",
-            "body": "<p>Reports say Episode X, reportedly to be directed by Jon Watts, centers on two new leads, with Daisy Ridley’s Rey in a mentoring role. Lucasfilm hasn’t confirmed details. Ahsoka Season 2 arrives Jan. 20, 2027 on Disney+.</p>",
-            "sources": [
-              {
-                "name": "ComicBook.com",
-                "url": "https://comicbook.com/starwars/news/star-wars-episode-x-casting-details-reveal-dual-leads-reys-role/"
-              },
-              {
-                "name": "The Direct",
-                "url": "https://thedirect.com/article/ahsoka-season-2-force-users-hayden-christensen-anakin-skywalker-natasha-liu-bordizzo-sabine-wren"
-              }
-            ]
-          }
-        ],
-        "image": {
-          "src": "images/2026-10-28-morning-pick-me-up.jpg",
-          "alt": "Heat at Atlanta tonight at 7, chasing a first win",
-          "credit": "NBA.com",
-          "sourceUrl": "https://www.nba.com/game/mia-vs-atl-0022600132"
-        }
-      }
-    ],
-    "audio": "audio/2026-10-28-morning.mp3"
   }
 ]

@@ -1,54 +1,53 @@
 {
-  "id": "2026-11-23-morning",
+  "id": "2026-11-30-morning",
   "label": "Monday",
-  "generatedAt": "2026-11-23T06:41:17-05:00",
+  "generatedAt": "2026-11-30T06:44:30-05:00",
   "url": "https://music-droid.github.io/Newsy/",
   "beats": [
     {
       "title": "World",
-      "headline": "Kerch Bridge falls; missiles in Poland; Badme retaken; Ebola emergency.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-world.jpg"
+      "headline": "Advent begins; Badme fighting; Ebola tops 6,000; Hormuz mines; Spain right.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-world.jpg"
     },
     {
       "title": "MAGA / MAHA promises kept",
-      "headline": "Permitting passes Senate, gas falls, cartel boss caught, MAHA trials.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-promises.jpg"
+      "headline": "Gas falls, new tariffs proposed, Trump Accounts top $9 billion.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-promises.jpg"
     },
     {
       "title": "Musk world",
-      "headline": "Tesla down 11% in AI rout; Cybercab rides in Dallas.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-musk.jpg"
+      "headline": "Tesla’s best week in 18 months; FCC clears Starmind.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-musk.jpg"
     },
     {
       "title": "Space",
-      "headline": "Starship eyes Florida; Vulcan cause found; Google picks New Glenn.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-space.jpg"
+      "headline": "China flies Pakistan’s first astronaut; Mexico presses SpaceX on debris.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-space.jpg"
     },
     {
       "title": "NASA",
-      "headline": "Voyager 1 hits one light-day, but data stops.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-nasa.jpg"
+      "headline": "Cygnus launches; nuclear Mars ship locked in; Voyager still silent.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-nasa.jpg"
     },
     {
       "title": "Catholic",
-      "headline": "Miami takes the Caymans; new Lectionary approved; Xiamen bishop ordained.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-catholic.jpg"
+      "headline": "Wenski in Key West and Caymans; Madrid martyrs; Congo tensions."
     },
     {
       "title": "Signs of the times",
-      "headline": "Countdown posted Nov. 22; Pedro Regis Nov. 21; Medjugorje Wednesday.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-signs.jpg"
+      "headline": "Countdown posted Nov. 29; Eduardo Nov. 27; Medjugorje Nov. 25.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-signs.jpg"
     },
     {
       "title": "Miami",
-      "headline": "Turkey Trot, parade, Zoo Lights Friday; gospel Christmas Dec. 12.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-miami.jpg"
+      "headline": "Gables tree lighting, parade Dec. 6; gospel at the Arsht Dec. 12.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-miami.jpg"
     },
     {
       "title": "Pick-me-up",
-      "headline": "Heat win seven straight; Star Wars gets Grammy nods.",
-      "image": "https://music-droid.github.io/Newsy/images/2026-11-23-morning-pick-me-up.jpg"
+      "headline": "Giannis scores 36 off the bench; Star Wars trailers loom.",
+      "image": "https://music-droid.github.io/Newsy/images/2026-11-30-morning-pick-me-up.jpg"
     }
   ],
-  "audio": "audio/2026-11-23-morning.mp3"
+  "audio": "audio/2026-11-30-morning.mp3"
 }
